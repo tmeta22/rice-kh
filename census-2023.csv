@@ -1,0 +1,79 @@
+province_code,name,rice_type,holdings,planted_ha,harvested_ha,production_t,yield_t_ha
+KH,Cambodia,non-aromatic,1154397.0,1650237.0,1640758.0,5574632.0,3.4
+KH,Cambodia,aromatic,307886.0,464549.0,462349.0,1365963.0,3.0
+KH,Cambodia,sticky,4216.0,3435.0,3431.0,9554.0,2.8
+03,Kampong Cham,non-aromatic,74108.0,86771.0,86162.0,328010.0,3.8
+03,Kampong Cham,aromatic,6207.0,6906.0,6827.0,22496.0,3.3
+03,Kampong Cham,sticky,402.0,205.0,204.0,625.0,3.1
+08,Kandal,non-aromatic,37377.0,43870.0,43591.0,198939.0,4.6
+08,Kandal,aromatic,2766.0,2695.0,2693.0,11272.0,4.2
+08,Kandal,sticky,16.0,4.0,4.0,13.0,3.5
+12,Phnom Penh,non-aromatic,3961.0,1962.0,1953.0,5635.0,2.9
+12,Phnom Penh,aromatic,327.0,168.0,164.0,539.0,3.3
+12,Phnom Penh,sticky,31.0,3.0,3.0,7.0,2.3
+14,Prey Veng,non-aromatic,103465.0,172093.0,171901.0,690777.0,4.0
+14,Prey Veng,aromatic,68316.0,65094.0,65076.0,198109.0,3.0
+14,Prey Veng,sticky,57.0,15.0,15.0,34.0,2.2
+20,Svay Rieng,non-aromatic,92175.0,80393.0,80337.0,205381.0,2.6
+20,Svay Rieng,aromatic,15658.0,14333.0,14323.0,33848.0,2.4
+20,Svay Rieng,sticky,187.0,897.0,897.0,2840.0,3.2
+21,Takeo,non-aromatic,136037.0,148068.0,145677.0,670728.0,4.6
+21,Takeo,aromatic,15439.0,9091.0,9071.0,33100.0,3.6
+21,Takeo,sticky,1141.0,167.0,167.0,623.0,3.7
+25,Tboung Khmum,non-aromatic,46924.0,46121.0,46085.0,125939.0,2.7
+25,Tboung Khmum,aromatic,6505.0,7114.0,7101.0,20177.0,2.8
+25,Tboung Khmum,sticky,31.0,40.0,40.0,97.0,2.4
+01,Banteay Meanchey,non-aromatic,66529.0,161135.0,159904.0,715048.0,4.5
+01,Banteay Meanchey,aromatic,23019.0,73187.0,72431.0,233925.0,3.2
+01,Banteay Meanchey,sticky,26.0,43.0,43.0,255.0,5.9
+02,Battambang,non-aromatic,51724.0,160530.0,158338.0,568444.0,3.6
+02,Battambang,aromatic,21118.0,72594.0,71901.0,274393.0,3.8
+02,Battambang,sticky,101.0,236.0,233.0,870.0,3.7
+04,Kampong Chhnang,non-aromatic,75629.0,93533.0,93298.0,305546.0,3.3
+04,Kampong Chhnang,aromatic,8617.0,8346.0,8332.0,24972.0,3.0
+04,Kampong Chhnang,sticky,100.0,23.0,23.0,32.0,1.4
+06,Kampong Thom,non-aromatic,57993.0,110479.0,109269.0,375086.0,3.4
+06,Kampong Thom,aromatic,20251.0,27108.0,27074.0,66653.0,2.5
+06,Kampong Thom,sticky,19.0,52.0,52.0,60.0,1.2
+15,Pursat,non-aromatic,45324.0,85704.0,85649.0,302073.0,3.5
+15,Pursat,aromatic,26951.0,44060.0,43995.0,152366.0,3.5
+15,Pursat,sticky,24.0,33.0,33.0,221.0,6.8
+17,Siemreap,non-aromatic,88464.0,149655.0,149348.0,353715.0,2.4
+17,Siemreap,aromatic,27828.0,41403.0,41282.0,91675.0,2.2
+17,Siemreap,sticky,101.0,89.0,89.0,414.0,4.6
+22,Oddar Meanchey,non-aromatic,22921.0,61879.0,61862.0,92751.0,1.5
+22,Oddar Meanchey,aromatic,3907.0,13157.0,13143.0,19568.0,1.5
+22,Oddar Meanchey,sticky,3.0,4.0,4.0,7.0,1.8
+24,Pailin,non-aromatic,316.0,788.0,788.0,1853.0,2.4
+24,Pailin,aromatic,308.0,1148.0,1145.0,3687.0,3.2
+24,Pailin,sticky,7.0,21.0,21.0,152.0,7.2
+07,Kampot,non-aromatic,81386.0,56222.0,56092.0,158998.0,2.8
+07,Kampot,aromatic,14114.0,9473.0,9402.0,26596.0,2.8
+07,Kampot,sticky,418.0,93.0,93.0,283.0,3.0
+09,Koh Kong,non-aromatic,2827.0,2077.0,2072.0,4473.0,2.2
+09,Koh Kong,aromatic,1065.0,783.0,769.0,1993.0,2.6
+09,Koh Kong,sticky,33.0,11.0,11.0,28.0,2.5
+18,Preah Sihanouk,non-aromatic,2201.0,3111.0,3110.0,7609.0,2.4
+18,Preah Sihanouk,aromatic,47.0,68.0,68.0,353.0,5.2
+18,Preah Sihanouk,sticky,,,,,
+23,Kep,non-aromatic,3617.0,2067.0,2066.0,4807.0,2.3
+23,Kep,aromatic,423.0,259.0,258.0,630.0,2.4
+23,Kep,sticky,38.0,4.0,4.0,10.0,2.2
+05,Kampong Speu,non-aromatic,104031.0,74419.0,74006.0,223612.0,3.0
+05,Kampong Speu,aromatic,16330.0,11774.0,11569.0,36200.0,3.1
+05,Kampong Speu,sticky,557.0,150.0,150.0,556.0,3.7
+10,Kratie,non-aromatic,14428.0,21605.0,21599.0,62357.0,2.9
+10,Kratie,aromatic,11801.0,19094.0,19060.0,44340.0,2.3
+10,Kratie,sticky,10.0,12.0,12.0,50.0,4.1
+11,Mondul Kiri,non-aromatic,6459.0,14342.0,14312.0,31130.0,2.2
+11,Mondul Kiri,aromatic,534.0,1595.0,1594.0,3471.0,2.2
+11,Mondul Kiri,sticky,19.0,22.0,22.0,42.0,1.9
+13,Preah Vihear,non-aromatic,21140.0,48034.0,47988.0,101249.0,2.1
+13,Preah Vihear,aromatic,10010.0,24721.0,24713.0,50537.0,2.0
+13,Preah Vihear,sticky,428.0,749.0,748.0,1621.0,2.2
+16,Ratanak Kiri,non-aromatic,6206.0,9206.0,9199.0,14999.0,1.6
+16,Ratanak Kiri,aromatic,5524.0,9211.0,9191.0,12922.0,1.4
+16,Ratanak Kiri,sticky,210.0,242.0,242.0,324.0,1.3
+19,Stung Treng,non-aromatic,9155.0,16174.0,16155.0,25473.0,1.6
+19,Stung Treng,aromatic,821.0,1168.0,1168.0,2143.0,1.8
+19,Stung Treng,sticky,257.0,319.0,319.0,391.0,1.2

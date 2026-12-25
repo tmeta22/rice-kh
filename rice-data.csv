@@ -1,0 +1,1509 @@
+source,year,product,measure,value,unit,flag
+FAOSTAT,1961,Rice,Area harvested,2182000.000000,ha,A
+FAOSTAT,1962,Rice,Area harvested,2286000.000000,ha,A
+FAOSTAT,1963,Rice,Area harvested,2233000.000000,ha,A
+FAOSTAT,1964,Rice,Area harvested,2377000.000000,ha,A
+FAOSTAT,1965,Rice,Area harvested,2344000.000000,ha,A
+FAOSTAT,1966,Rice,Area harvested,2182000.000000,ha,A
+FAOSTAT,1967,Rice,Area harvested,2020000.000000,ha,A
+FAOSTAT,1968,Rice,Area harvested,2324000.000000,ha,A
+FAOSTAT,1969,Rice,Area harvested,1944000.000000,ha,A
+FAOSTAT,1970,Rice,Area harvested,2399000.000000,ha,A
+FAOSTAT,1971,Rice,Area harvested,1880000.000000,ha,A
+FAOSTAT,1972,Rice,Area harvested,1399000.000000,ha,A
+FAOSTAT,1973,Rice,Area harvested,811000.000000,ha,A
+FAOSTAT,1974,Rice,Area harvested,555000.000000,ha,A
+FAOSTAT,1975,Rice,Area harvested,900000.000000,ha,E
+FAOSTAT,1976,Rice,Area harvested,1000000.000000,ha,E
+FAOSTAT,1977,Rice,Area harvested,1000000.000000,ha,E
+FAOSTAT,1978,Rice,Area harvested,1000000.000000,ha,E
+FAOSTAT,1979,Rice,Area harvested,774000.000000,ha,A
+FAOSTAT,1980,Rice,Area harvested,1440000.000000,ha,A
+FAOSTAT,1981,Rice,Area harvested,1317000.000000,ha,A
+FAOSTAT,1982,Rice,Area harvested,1615000.000000,ha,A
+FAOSTAT,1983,Rice,Area harvested,1612000.000000,ha,A
+FAOSTAT,1984,Rice,Area harvested,978000.000000,ha,A
+FAOSTAT,1985,Rice,Area harvested,1450000.000000,ha,A
+FAOSTAT,1986,Rice,Area harvested,1520000.000000,ha,A
+FAOSTAT,1987,Rice,Area harvested,1370000.000000,ha,A
+FAOSTAT,1988,Rice,Area harvested,1825000.000000,ha,A
+FAOSTAT,1989,Rice,Area harvested,1861000.000000,ha,A
+FAOSTAT,1990,Rice,Area harvested,1855000.000000,ha,A
+FAOSTAT,1991,Rice,Area harvested,1719000.000000,ha,A
+FAOSTAT,1992,Rice,Area harvested,1685400.000000,ha,A
+FAOSTAT,1993,Rice,Area harvested,1823625.000000,ha,A
+FAOSTAT,1994,Rice,Area harvested,1494600.000000,ha,A
+FAOSTAT,1995,Rice,Area harvested,1924000.000000,ha,A
+FAOSTAT,1996,Rice,Area harvested,1879000.000000,ha,A
+FAOSTAT,1997,Rice,Area harvested,1928689.000000,ha,A
+FAOSTAT,1998,Rice,Area harvested,1962566.000000,ha,A
+FAOSTAT,1999,Rice,Area harvested,2079442.000000,ha,A
+FAOSTAT,2000,Rice,Area harvested,1903159.000000,ha,A
+FAOSTAT,2001,Rice,Area harvested,1980295.000000,ha,A
+FAOSTAT,2002,Rice,Area harvested,1994645.000000,ha,A
+FAOSTAT,2003,Rice,Area harvested,2242036.000000,ha,A
+FAOSTAT,2004,Rice,Area harvested,2109050.000000,ha,A
+FAOSTAT,2005,Rice,Area harvested,2414500.000000,ha,A
+FAOSTAT,2006,Rice,Area harvested,2516415.000000,ha,A
+FAOSTAT,2007,Rice,Area harvested,2566000.000000,ha,A
+FAOSTAT,2008,Rice,Area harvested,2613363.000000,ha,A
+FAOSTAT,2009,Rice,Area harvested,2674603.000000,ha,A
+FAOSTAT,2010,Rice,Area harvested,2776507.000000,ha,A
+FAOSTAT,2011,Rice,Area harvested,2968529.000000,ha,A
+FAOSTAT,2012,Rice,Area harvested,3007545.000000,ha,A
+FAOSTAT,2013,Rice,Area harvested,2969000.000000,ha,A
+FAOSTAT,2014,Rice,Area harvested,3029000.000000,ha,A
+FAOSTAT,2015,Rice,Area harvested,3026000.000000,ha,A
+FAOSTAT,2016,Rice,Area harvested,3100000.000000,ha,A
+FAOSTAT,2017,Rice,Area harvested,3190000.000000,ha,A
+FAOSTAT,2018,Rice,Area harvested,3248000.000000,ha,A
+FAOSTAT,2019,Rice,Area harvested,3264000.000000,ha,A
+FAOSTAT,2020,Rice,Area harvested,3269000.000000,ha,A
+FAOSTAT,2021,Rice,Area harvested,3498000.000000,ha,A
+FAOSTAT,2022,Rice,Area harvested,3341800.000000,ha,A
+FAOSTAT,2023,Rice,Area harvested,3661200.000000,ha,A
+FAOSTAT,2024,Rice,Area harvested,3897096.000000,ha,I
+FAOSTAT,1961,Rice,Yield,1092.100000,kg/ha,A
+FAOSTAT,1962,Rice,Yield,892.000000,kg/ha,A
+FAOSTAT,1963,Rice,Yield,1174.200000,kg/ha,A
+FAOSTAT,1964,Rice,Yield,1161.100000,kg/ha,A
+FAOSTAT,1965,Rice,Yield,1066.600000,kg/ha,A
+FAOSTAT,1966,Rice,Yield,1088.900000,kg/ha,A
+FAOSTAT,1967,Rice,Yield,1216.300000,kg/ha,A
+FAOSTAT,1968,Rice,Yield,1398.900000,kg/ha,A
+FAOSTAT,1969,Rice,Yield,1287.600000,kg/ha,A
+FAOSTAT,1970,Rice,Yield,1589.800000,kg/ha,A
+FAOSTAT,1971,Rice,Yield,1453.200000,kg/ha,A
+FAOSTAT,1972,Rice,Yield,1377.400000,kg/ha,A
+FAOSTAT,1973,Rice,Yield,1294.700000,kg/ha,A
+FAOSTAT,1974,Rice,Yield,1144.100000,kg/ha,A
+FAOSTAT,1975,Rice,Yield,1200.000000,kg/ha,E
+FAOSTAT,1976,Rice,Yield,1100.000000,kg/ha,E
+FAOSTAT,1977,Rice,Yield,1000.000000,kg/ha,E
+FAOSTAT,1978,Rice,Yield,1000.000000,kg/ha,E
+FAOSTAT,1979,Rice,Yield,695.100000,kg/ha,A
+FAOSTAT,1980,Rice,Yield,1192.400000,kg/ha,A
+FAOSTAT,1981,Rice,Yield,1131.400000,kg/ha,A
+FAOSTAT,1982,Rice,Yield,1206.800000,kg/ha,A
+FAOSTAT,1983,Rice,Yield,1264.900000,kg/ha,A
+FAOSTAT,1984,Rice,Yield,1288.300000,kg/ha,A
+FAOSTAT,1985,Rice,Yield,1249.700000,kg/ha,A
+FAOSTAT,1986,Rice,Yield,1377.000000,kg/ha,A
+FAOSTAT,1987,Rice,Yield,1324.800000,kg/ha,A
+FAOSTAT,1988,Rice,Yield,1369.900000,kg/ha,A
+FAOSTAT,1989,Rice,Yield,1435.800000,kg/ha,A
+FAOSTAT,1990,Rice,Yield,1347.700000,kg/ha,A
+FAOSTAT,1991,Rice,Yield,1396.200000,kg/ha,A
+FAOSTAT,1992,Rice,Yield,1317.800000,kg/ha,A
+FAOSTAT,1993,Rice,Yield,1306.900000,kg/ha,A
+FAOSTAT,1994,Rice,Yield,1487.700000,kg/ha,A
+FAOSTAT,1995,Rice,Yield,1792.000000,kg/ha,A
+FAOSTAT,1996,Rice,Yield,1811.600000,kg/ha,A
+FAOSTAT,1997,Rice,Yield,1770.600000,kg/ha,A
+FAOSTAT,1998,Rice,Yield,1788.400000,kg/ha,A
+FAOSTAT,1999,Rice,Yield,1943.300000,kg/ha,A
+FAOSTAT,2000,Rice,Yield,2115.500000,kg/ha,A
+FAOSTAT,2001,Rice,Yield,2069.900000,kg/ha,A
+FAOSTAT,2002,Rice,Yield,1916.400000,kg/ha,A
+FAOSTAT,2003,Rice,Yield,2101.200000,kg/ha,A
+FAOSTAT,2004,Rice,Yield,1977.300000,kg/ha,A
+FAOSTAT,2005,Rice,Yield,2479.300000,kg/ha,A
+FAOSTAT,2006,Rice,Yield,2489.300000,kg/ha,A
+FAOSTAT,2007,Rice,Yield,2621.600000,kg/ha,A
+FAOSTAT,2008,Rice,Yield,2745.700000,kg/ha,A
+FAOSTAT,2009,Rice,Yield,2836.300000,kg/ha,A
+FAOSTAT,2010,Rice,Yield,2969.700000,kg/ha,A
+FAOSTAT,2011,Rice,Yield,2957.400000,kg/ha,A
+FAOSTAT,2012,Rice,Yield,3089.200000,kg/ha,A
+FAOSTAT,2013,Rice,Yield,3162.700000,kg/ha,A
+FAOSTAT,2014,Rice,Yield,3078.200000,kg/ha,A
+FAOSTAT,2015,Rice,Yield,3084.900000,kg/ha,A
+FAOSTAT,2016,Rice,Yield,3210.300000,kg/ha,A
+FAOSTAT,2017,Rice,Yield,3297.200000,kg/ha,A
+FAOSTAT,2018,Rice,Yield,3353.400000,kg/ha,A
+FAOSTAT,2019,Rice,Yield,3335.100000,kg/ha,A
+FAOSTAT,2020,Rice,Yield,3345.400000,kg/ha,A
+FAOSTAT,2021,Rice,Yield,3489.700000,kg/ha,A
+FAOSTAT,2022,Rice,Yield,3546.500000,kg/ha,A
+FAOSTAT,2023,Rice,Yield,3601.700000,kg/ha,A
+FAOSTAT,2024,Rice,Yield,3643.700000,kg/ha,E
+FAOSTAT,1961,Rice,Production,2383000.000000,t,A
+FAOSTAT,1962,Rice,Production,2039000.000000,t,A
+FAOSTAT,1963,Rice,Production,2622000.000000,t,A
+FAOSTAT,1964,Rice,Production,2760000.000000,t,A
+FAOSTAT,1965,Rice,Production,2500000.000000,t,A
+FAOSTAT,1966,Rice,Production,2376000.000000,t,A
+FAOSTAT,1967,Rice,Production,2457000.000000,t,A
+FAOSTAT,1968,Rice,Production,3251000.000000,t,A
+FAOSTAT,1969,Rice,Production,2503000.000000,t,A
+FAOSTAT,1970,Rice,Production,3814000.000000,t,A
+FAOSTAT,1971,Rice,Production,2732000.000000,t,A
+FAOSTAT,1972,Rice,Production,1927000.000000,t,A
+FAOSTAT,1973,Rice,Production,1050000.000000,t,A
+FAOSTAT,1974,Rice,Production,635000.000000,t,A
+FAOSTAT,1975,Rice,Production,1080000.000000,t,E
+FAOSTAT,1976,Rice,Production,1100000.000000,t,E
+FAOSTAT,1977,Rice,Production,1000000.000000,t,E
+FAOSTAT,1978,Rice,Production,1000000.000000,t,E
+FAOSTAT,1979,Rice,Production,538000.000000,t,A
+FAOSTAT,1980,Rice,Production,1717000.000000,t,A
+FAOSTAT,1981,Rice,Production,1490000.000000,t,A
+FAOSTAT,1982,Rice,Production,1949000.000000,t,A
+FAOSTAT,1983,Rice,Production,2039000.000000,t,A
+FAOSTAT,1984,Rice,Production,1260000.000000,t,A
+FAOSTAT,1985,Rice,Production,1812000.000000,t,A
+FAOSTAT,1986,Rice,Production,2093000.000000,t,A
+FAOSTAT,1987,Rice,Production,1815000.000000,t,A
+FAOSTAT,1988,Rice,Production,2500000.000000,t,A
+FAOSTAT,1989,Rice,Production,2672000.000000,t,A
+FAOSTAT,1990,Rice,Production,2500000.000000,t,A
+FAOSTAT,1991,Rice,Production,2400000.000000,t,A
+FAOSTAT,1992,Rice,Production,2221000.000000,t,A
+FAOSTAT,1993,Rice,Production,2383350.000000,t,A
+FAOSTAT,1994,Rice,Production,2223500.000000,t,A
+FAOSTAT,1995,Rice,Production,3447800.000000,t,A
+FAOSTAT,1996,Rice,Production,3404000.000000,t,A
+FAOSTAT,1997,Rice,Production,3414917.000000,t,A
+FAOSTAT,1998,Rice,Production,3509871.000000,t,A
+FAOSTAT,1999,Rice,Production,4040900.000000,t,A
+FAOSTAT,2000,Rice,Production,4026092.000000,t,A
+FAOSTAT,2001,Rice,Production,4099016.000000,t,A
+FAOSTAT,2002,Rice,Production,3822509.000000,t,A
+FAOSTAT,2003,Rice,Production,4710957.000000,t,A
+FAOSTAT,2004,Rice,Production,4170284.000000,t,A
+FAOSTAT,2005,Rice,Production,5986200.000000,t,A
+FAOSTAT,2006,Rice,Production,6264123.000000,t,A
+FAOSTAT,2007,Rice,Production,6727000.000000,t,A
+FAOSTAT,2008,Rice,Production,7175473.000000,t,A
+FAOSTAT,2009,Rice,Production,7585870.000000,t,A
+FAOSTAT,2010,Rice,Production,8245320.000000,t,A
+FAOSTAT,2011,Rice,Production,8779000.000000,t,A
+FAOSTAT,2012,Rice,Production,9290940.000000,t,A
+FAOSTAT,2013,Rice,Production,9390000.000000,t,A
+FAOSTAT,2014,Rice,Production,9324000.000000,t,A
+FAOSTAT,2015,Rice,Production,9335000.000000,t,A
+FAOSTAT,2016,Rice,Production,9952000.000000,t,A
+FAOSTAT,2017,Rice,Production,10518000.000000,t,A
+FAOSTAT,2018,Rice,Production,10892000.000000,t,A
+FAOSTAT,2019,Rice,Production,10885700.000000,t,A
+FAOSTAT,2020,Rice,Production,10936000.000000,t,A
+FAOSTAT,2021,Rice,Production,12207000.000000,t,A
+FAOSTAT,2022,Rice,Production,11851700.000000,t,A
+FAOSTAT,2023,Rice,Production,13186400.000000,t,A
+FAOSTAT,2024,Rice,Production,14200000.000000,t,X
+FAOSTAT,2000,Husked rice,Import quantity,10970.000000,t,X
+FAOSTAT,2001,Husked rice,Import quantity,0.000000,t,A
+FAOSTAT,2002,Husked rice,Import quantity,874.000000,t,A
+FAOSTAT,2003,Husked rice,Import quantity,1000.000000,t,A
+FAOSTAT,2004,Husked rice,Import quantity,131.000000,t,A
+FAOSTAT,2005,Husked rice,Import quantity,0.000000,t,X
+FAOSTAT,2006,Husked rice,Import quantity,0.000000,t,X
+FAOSTAT,2007,Husked rice,Import quantity,0.000000,t,E
+FAOSTAT,2008,Husked rice,Import quantity,0.000000,t,E
+FAOSTAT,2009,Husked rice,Import quantity,0.000000,t,E
+FAOSTAT,2010,Husked rice,Import quantity,4043.000000,t,A
+FAOSTAT,2011,Husked rice,Import quantity,1838.000000,t,A
+FAOSTAT,2012,Husked rice,Import quantity,2808.000000,t,A
+FAOSTAT,2013,Husked rice,Import quantity,605.000000,t,A
+FAOSTAT,2014,Husked rice,Import quantity,9092.180000,t,A
+FAOSTAT,2015,Husked rice,Import quantity,300.800000,t,A
+FAOSTAT,2016,Husked rice,Import quantity,4140.130000,t,A
+FAOSTAT,2017,Husked rice,Import quantity,1839.000000,t,I
+FAOSTAT,2018,Husked rice,Import quantity,3312.230000,t,I
+FAOSTAT,2019,Husked rice,Import quantity,2419.080000,t,A
+FAOSTAT,2020,Husked rice,Import quantity,1018.380000,t,A
+FAOSTAT,2021,Husked rice,Import quantity,2129.480000,t,A
+FAOSTAT,2022,Husked rice,Import quantity,1405.080000,t,A
+FAOSTAT,2023,Husked rice,Import quantity,3558.660000,t,A
+FAOSTAT,2024,Husked rice,Import quantity,2132.290000,t,A
+FAOSTAT,2000,Husked rice,Import value,2788.000000,1000 USD,X
+FAOSTAT,2001,Husked rice,Import value,0.000000,1000 USD,A
+FAOSTAT,2002,Husked rice,Import value,264.000000,1000 USD,A
+FAOSTAT,2003,Husked rice,Import value,115.000000,1000 USD,A
+FAOSTAT,2004,Husked rice,Import value,20.000000,1000 USD,A
+FAOSTAT,2005,Husked rice,Import value,0.000000,1000 USD,X
+FAOSTAT,2006,Husked rice,Import value,0.000000,1000 USD,X
+FAOSTAT,2007,Husked rice,Import value,0.000000,1000 USD,E
+FAOSTAT,2008,Husked rice,Import value,0.000000,1000 USD,E
+FAOSTAT,2009,Husked rice,Import value,0.000000,1000 USD,E
+FAOSTAT,2010,Husked rice,Import value,2209.000000,1000 USD,A
+FAOSTAT,2011,Husked rice,Import value,1052.000000,1000 USD,A
+FAOSTAT,2012,Husked rice,Import value,1544.000000,1000 USD,A
+FAOSTAT,2013,Husked rice,Import value,329.000000,1000 USD,A
+FAOSTAT,2014,Husked rice,Import value,5151.000000,1000 USD,A
+FAOSTAT,2015,Husked rice,Import value,118.000000,1000 USD,A
+FAOSTAT,2016,Husked rice,Import value,2077.000000,1000 USD,A
+FAOSTAT,2017,Husked rice,Import value,967.000000,1000 USD,A
+FAOSTAT,2018,Husked rice,Import value,1873.000000,1000 USD,A
+FAOSTAT,2019,Husked rice,Import value,1235.000000,1000 USD,A
+FAOSTAT,2020,Husked rice,Import value,520.000000,1000 USD,A
+FAOSTAT,2021,Husked rice,Import value,1127.000000,1000 USD,A
+FAOSTAT,2022,Husked rice,Import value,767.000000,1000 USD,A
+FAOSTAT,2023,Husked rice,Import value,2275.000000,1000 USD,A
+FAOSTAT,2024,Husked rice,Import value,1204.000000,1000 USD,A
+FAOSTAT,2000,Husked rice,Export quantity,300.000000,t,A
+FAOSTAT,2004,Husked rice,Export quantity,182.000000,t,A
+FAOSTAT,2005,Husked rice,Export quantity,396.000000,t,X
+FAOSTAT,2006,Husked rice,Export quantity,1648.000000,t,X
+FAOSTAT,2007,Husked rice,Export quantity,1472.000000,t,X
+FAOSTAT,2008,Husked rice,Export quantity,702.000000,t,X
+FAOSTAT,2009,Husked rice,Export quantity,2326.000000,t,X
+FAOSTAT,2010,Husked rice,Export quantity,33.000000,t,A
+FAOSTAT,2011,Husked rice,Export quantity,0.000000,t,X
+FAOSTAT,2012,Husked rice,Export quantity,5.000000,t,A
+FAOSTAT,2013,Husked rice,Export quantity,123.000000,t,A
+FAOSTAT,2014,Husked rice,Export quantity,1.620000,t,A
+FAOSTAT,2015,Husked rice,Export quantity,16.950000,t,A
+FAOSTAT,2016,Husked rice,Export quantity,643.500000,t,A
+FAOSTAT,2017,Husked rice,Export quantity,1352.070000,t,I
+FAOSTAT,2018,Husked rice,Export quantity,947.360000,t,I
+FAOSTAT,2019,Husked rice,Export quantity,4820.600000,t,A
+FAOSTAT,2020,Husked rice,Export quantity,12057.800000,t,A
+FAOSTAT,2021,Husked rice,Export quantity,5983.320000,t,A
+FAOSTAT,2022,Husked rice,Export quantity,5600.950000,t,A
+FAOSTAT,2023,Husked rice,Export quantity,6704.640000,t,A
+FAOSTAT,2024,Husked rice,Export quantity,4557.150000,t,A
+FAOSTAT,2000,Husked rice,Export value,99.000000,1000 USD,A
+FAOSTAT,2004,Husked rice,Export value,35.000000,1000 USD,A
+FAOSTAT,2005,Husked rice,Export value,159.000000,1000 USD,X
+FAOSTAT,2006,Husked rice,Export value,613.000000,1000 USD,X
+FAOSTAT,2007,Husked rice,Export value,670.000000,1000 USD,X
+FAOSTAT,2008,Husked rice,Export value,350.000000,1000 USD,X
+FAOSTAT,2009,Husked rice,Export value,1102.000000,1000 USD,X
+FAOSTAT,2010,Husked rice,Export value,54.000000,1000 USD,A
+FAOSTAT,2011,Husked rice,Export value,0.000000,1000 USD,X
+FAOSTAT,2012,Husked rice,Export value,6.000000,1000 USD,A
+FAOSTAT,2013,Husked rice,Export value,53.000000,1000 USD,A
+FAOSTAT,2014,Husked rice,Export value,2.000000,1000 USD,A
+FAOSTAT,2015,Husked rice,Export value,24.000000,1000 USD,A
+FAOSTAT,2016,Husked rice,Export value,429.000000,1000 USD,A
+FAOSTAT,2017,Husked rice,Export value,883.000000,1000 USD,A
+FAOSTAT,2018,Husked rice,Export value,612.000000,1000 USD,A
+FAOSTAT,2019,Husked rice,Export value,3412.000000,1000 USD,A
+FAOSTAT,2020,Husked rice,Export value,7789.000000,1000 USD,A
+FAOSTAT,2021,Husked rice,Export value,4441.000000,1000 USD,A
+FAOSTAT,2022,Husked rice,Export value,5334.000000,1000 USD,A
+FAOSTAT,2023,Husked rice,Export value,6365.000000,1000 USD,A
+FAOSTAT,2024,Husked rice,Export value,4511.000000,1000 USD,A
+FAOSTAT,2000,Rice,Import quantity,23697.000000,t,A
+FAOSTAT,2001,Rice,Import quantity,20857.000000,t,A
+FAOSTAT,2002,Rice,Import quantity,17843.000000,t,A
+FAOSTAT,2003,Rice,Import quantity,6620.000000,t,A
+FAOSTAT,2004,Rice,Import quantity,100.000000,t,A
+FAOSTAT,2005,Rice,Import quantity,700.000000,t,X
+FAOSTAT,2006,Rice,Import quantity,1160.000000,t,X
+FAOSTAT,2007,Rice,Import quantity,0.000000,t,X
+FAOSTAT,2008,Rice,Import quantity,0.000000,t,X
+FAOSTAT,2009,Rice,Import quantity,0.000000,t,E
+FAOSTAT,2010,Rice,Import quantity,0.000000,t,E
+FAOSTAT,2011,Rice,Import quantity,0.000000,t,E
+FAOSTAT,2012,Rice,Import quantity,102.000000,t,A
+FAOSTAT,2013,Rice,Import quantity,51.000000,t,A
+FAOSTAT,2015,Rice,Import quantity,24.050000,t,A
+FAOSTAT,2017,Rice,Import quantity,0.000000,t,A
+FAOSTAT,2019,Rice,Import quantity,493.620000,t,A
+FAOSTAT,2020,Rice,Import quantity,1857.040000,t,A
+FAOSTAT,2021,Rice,Import quantity,3516.760000,t,A
+FAOSTAT,2022,Rice,Import quantity,2588.640000,t,A
+FAOSTAT,2023,Rice,Import quantity,4282.820000,t,A
+FAOSTAT,2024,Rice,Import quantity,3392.060000,t,A
+FAOSTAT,2000,Rice,Import value,3832.000000,1000 USD,A
+FAOSTAT,2001,Rice,Import value,2760.000000,1000 USD,A
+FAOSTAT,2002,Rice,Import value,2143.000000,1000 USD,A
+FAOSTAT,2003,Rice,Import value,779.000000,1000 USD,A
+FAOSTAT,2004,Rice,Import value,30.000000,1000 USD,A
+FAOSTAT,2005,Rice,Import value,222.000000,1000 USD,X
+FAOSTAT,2006,Rice,Import value,510.000000,1000 USD,X
+FAOSTAT,2007,Rice,Import value,0.000000,1000 USD,X
+FAOSTAT,2008,Rice,Import value,0.000000,1000 USD,X
+FAOSTAT,2009,Rice,Import value,0.000000,1000 USD,E
+FAOSTAT,2010,Rice,Import value,0.000000,1000 USD,E
+FAOSTAT,2011,Rice,Import value,0.000000,1000 USD,E
+FAOSTAT,2012,Rice,Import value,60.000000,1000 USD,A
+FAOSTAT,2013,Rice,Import value,18.000000,1000 USD,A
+FAOSTAT,2015,Rice,Import value,20.000000,1000 USD,A
+FAOSTAT,2017,Rice,Import value,0.000000,1000 USD,A
+FAOSTAT,2019,Rice,Import value,213.000000,1000 USD,A
+FAOSTAT,2020,Rice,Import value,813.000000,1000 USD,A
+FAOSTAT,2021,Rice,Import value,1617.000000,1000 USD,A
+FAOSTAT,2022,Rice,Import value,1257.000000,1000 USD,A
+FAOSTAT,2023,Rice,Import value,1913.000000,1000 USD,A
+FAOSTAT,2024,Rice,Import value,2459.000000,1000 USD,A
+FAOSTAT,2000,Rice,Export quantity,364.000000,t,A
+FAOSTAT,2011,Rice,Export quantity,1356.000000,t,A
+FAOSTAT,2012,Rice,Export quantity,0.000000,t,X
+FAOSTAT,2013,Rice,Export quantity,10.000000,t,A
+FAOSTAT,2014,Rice,Export quantity,101.000000,t,A
+FAOSTAT,2015,Rice,Export quantity,268.800000,t,A
+FAOSTAT,2016,Rice,Export quantity,2288.520000,t,A
+FAOSTAT,2017,Rice,Export quantity,2589.960000,t,I
+FAOSTAT,2018,Rice,Export quantity,2011.550000,t,I
+FAOSTAT,2019,Rice,Export quantity,17.000000,t,A
+FAOSTAT,2020,Rice,Export quantity,83.730000,t,A
+FAOSTAT,2021,Rice,Export quantity,1.000000,t,A
+FAOSTAT,2023,Rice,Export quantity,1124783.000000,t,A
+FAOSTAT,2024,Rice,Export quantity,5011851.460000,t,A
+FAOSTAT,2000,Rice,Export value,73.000000,1000 USD,A
+FAOSTAT,2011,Rice,Export value,556.000000,1000 USD,A
+FAOSTAT,2012,Rice,Export value,0.000000,1000 USD,X
+FAOSTAT,2013,Rice,Export value,13.000000,1000 USD,A
+FAOSTAT,2014,Rice,Export value,30.000000,1000 USD,A
+FAOSTAT,2015,Rice,Export value,89.000000,1000 USD,A
+FAOSTAT,2016,Rice,Export value,713.000000,1000 USD,A
+FAOSTAT,2017,Rice,Export value,814.000000,1000 USD,A
+FAOSTAT,2018,Rice,Export value,662.000000,1000 USD,A
+FAOSTAT,2019,Rice,Export value,8.000000,1000 USD,A
+FAOSTAT,2020,Rice,Export value,48.000000,1000 USD,A
+FAOSTAT,2021,Rice,Export value,3.000000,1000 USD,A
+FAOSTAT,2023,Rice,Export value,348299.000000,1000 USD,A
+FAOSTAT,2024,Rice,Export value,1398243.000000,1000 USD,A
+FAOSTAT,1998,"Rice, broken",Import quantity,22820.000000,t,X
+FAOSTAT,1999,"Rice, broken",Import quantity,17331.000000,t,X
+FAOSTAT,2001,"Rice, broken",Import quantity,1003.000000,t,A
+FAOSTAT,2002,"Rice, broken",Import quantity,1.000000,t,A
+FAOSTAT,2003,"Rice, broken",Import quantity,1.000000,t,I
+FAOSTAT,2004,"Rice, broken",Import quantity,0.000000,t,I
+FAOSTAT,2005,"Rice, broken",Import quantity,32160.000000,t,X
+FAOSTAT,2006,"Rice, broken",Import quantity,30311.000000,t,X
+FAOSTAT,2007,"Rice, broken",Import quantity,36930.000000,t,X
+FAOSTAT,2008,"Rice, broken",Import quantity,20026.000000,t,X
+FAOSTAT,2009,"Rice, broken",Import quantity,12875.000000,t,X
+FAOSTAT,2010,"Rice, broken",Import quantity,58573.000000,t,X
+FAOSTAT,2011,"Rice, broken",Import quantity,7196.000000,t,X
+FAOSTAT,2012,"Rice, broken",Import quantity,6174.000000,t,A
+FAOSTAT,2013,"Rice, broken",Import quantity,0.000000,t,X
+FAOSTAT,2014,"Rice, broken",Import quantity,85.450000,t,A
+FAOSTAT,2016,"Rice, broken",Import quantity,3917.600000,t,A
+FAOSTAT,2017,"Rice, broken",Import quantity,243.050000,t,I
+FAOSTAT,2018,"Rice, broken",Import quantity,371.630000,t,I
+FAOSTAT,2019,"Rice, broken",Import quantity,28.540000,t,A
+FAOSTAT,2020,"Rice, broken",Import quantity,3029.220000,t,A
+FAOSTAT,2021,"Rice, broken",Import quantity,1028.640000,t,A
+FAOSTAT,2022,"Rice, broken",Import quantity,337.990000,t,A
+FAOSTAT,2023,"Rice, broken",Import quantity,7238.450000,t,A
+FAOSTAT,2024,"Rice, broken",Import quantity,1463.460000,t,A
+FAOSTAT,1998,"Rice, broken",Import value,5038.000000,1000 USD,X
+FAOSTAT,1999,"Rice, broken",Import value,3883.000000,1000 USD,X
+FAOSTAT,2001,"Rice, broken",Import value,121.000000,1000 USD,A
+FAOSTAT,2002,"Rice, broken",Import value,0.000000,1000 USD,A
+FAOSTAT,2003,"Rice, broken",Import value,0.000000,1000 USD,I
+FAOSTAT,2004,"Rice, broken",Import value,0.000000,1000 USD,E
+FAOSTAT,2005,"Rice, broken",Import value,6113.000000,1000 USD,X
+FAOSTAT,2006,"Rice, broken",Import value,6124.000000,1000 USD,X
+FAOSTAT,2007,"Rice, broken",Import value,8898.000000,1000 USD,X
+FAOSTAT,2008,"Rice, broken",Import value,5000.000000,1000 USD,I
+FAOSTAT,2009,"Rice, broken",Import value,4378.000000,1000 USD,X
+FAOSTAT,2010,"Rice, broken",Import value,51704.000000,1000 USD,X
+FAOSTAT,2011,"Rice, broken",Import value,2765.000000,1000 USD,X
+FAOSTAT,2012,"Rice, broken",Import value,763.000000,1000 USD,A
+FAOSTAT,2013,"Rice, broken",Import value,0.000000,1000 USD,X
+FAOSTAT,2014,"Rice, broken",Import value,10.000000,1000 USD,A
+FAOSTAT,2016,"Rice, broken",Import value,1170.000000,1000 USD,A
+FAOSTAT,2017,"Rice, broken",Import value,76.000000,1000 USD,A
+FAOSTAT,2018,"Rice, broken",Import value,120.000000,1000 USD,A
+FAOSTAT,2019,"Rice, broken",Import value,9.000000,1000 USD,A
+FAOSTAT,2020,"Rice, broken",Import value,1098.000000,1000 USD,A
+FAOSTAT,2021,"Rice, broken",Import value,392.000000,1000 USD,A
+FAOSTAT,2022,"Rice, broken",Import value,108.000000,1000 USD,A
+FAOSTAT,2023,"Rice, broken",Import value,2238.000000,1000 USD,A
+FAOSTAT,2024,"Rice, broken",Import value,1046.000000,1000 USD,A
+FAOSTAT,1998,"Rice, broken",Export quantity,100.000000,t,X
+FAOSTAT,1999,"Rice, broken",Export quantity,1239.000000,t,X
+FAOSTAT,2000,"Rice, broken",Export quantity,1005.000000,t,A
+FAOSTAT,2005,"Rice, broken",Export quantity,578.000000,t,X
+FAOSTAT,2006,"Rice, broken",Export quantity,303.000000,t,X
+FAOSTAT,2007,"Rice, broken",Export quantity,482.000000,t,X
+FAOSTAT,2008,"Rice, broken",Export quantity,605.000000,t,X
+FAOSTAT,2009,"Rice, broken",Export quantity,2678.000000,t,X
+FAOSTAT,2010,"Rice, broken",Export quantity,2946.000000,t,A
+FAOSTAT,2011,"Rice, broken",Export quantity,5594.000000,t,A
+FAOSTAT,2012,"Rice, broken",Export quantity,2247.000000,t,A
+FAOSTAT,2013,"Rice, broken",Export quantity,4053.000000,t,A
+FAOSTAT,2014,"Rice, broken",Export quantity,6453.890000,t,A
+FAOSTAT,2015,"Rice, broken",Export quantity,4499.290000,t,A
+FAOSTAT,2016,"Rice, broken",Export quantity,2237.160000,t,A
+FAOSTAT,2017,"Rice, broken",Export quantity,2411.910000,t,I
+FAOSTAT,2018,"Rice, broken",Export quantity,4068.340000,t,I
+FAOSTAT,2019,"Rice, broken",Export quantity,3897.150000,t,A
+FAOSTAT,2020,"Rice, broken",Export quantity,3943.850000,t,A
+FAOSTAT,2021,"Rice, broken",Export quantity,6712.870000,t,A
+FAOSTAT,2022,"Rice, broken",Export quantity,6829.880000,t,A
+FAOSTAT,2023,"Rice, broken",Export quantity,10646.600000,t,A
+FAOSTAT,2024,"Rice, broken",Export quantity,7334.230000,t,A
+FAOSTAT,1998,"Rice, broken",Export value,23.000000,1000 USD,X
+FAOSTAT,1999,"Rice, broken",Export value,216.000000,1000 USD,X
+FAOSTAT,2000,"Rice, broken",Export value,286.000000,1000 USD,A
+FAOSTAT,2005,"Rice, broken",Export value,212.000000,1000 USD,X
+FAOSTAT,2006,"Rice, broken",Export value,94.000000,1000 USD,X
+FAOSTAT,2007,"Rice, broken",Export value,136.000000,1000 USD,X
+FAOSTAT,2008,"Rice, broken",Export value,304.000000,1000 USD,X
+FAOSTAT,2009,"Rice, broken",Export value,1102.000000,1000 USD,X
+FAOSTAT,2010,"Rice, broken",Export value,2146.000000,1000 USD,A
+FAOSTAT,2011,"Rice, broken",Export value,2687.000000,1000 USD,A
+FAOSTAT,2012,"Rice, broken",Export value,903.000000,1000 USD,A
+FAOSTAT,2013,"Rice, broken",Export value,1880.000000,1000 USD,A
+FAOSTAT,2014,"Rice, broken",Export value,2453.000000,1000 USD,A
+FAOSTAT,2015,"Rice, broken",Export value,1808.000000,1000 USD,A
+FAOSTAT,2016,"Rice, broken",Export value,1199.000000,1000 USD,A
+FAOSTAT,2017,"Rice, broken",Export value,1224.000000,1000 USD,A
+FAOSTAT,2018,"Rice, broken",Export value,2175.000000,1000 USD,A
+FAOSTAT,2019,"Rice, broken",Export value,2354.000000,1000 USD,A
+FAOSTAT,2020,"Rice, broken",Export value,2471.000000,1000 USD,A
+FAOSTAT,2021,"Rice, broken",Export value,3864.000000,1000 USD,A
+FAOSTAT,2022,"Rice, broken",Export value,4369.000000,1000 USD,A
+FAOSTAT,2023,"Rice, broken",Export value,6067.000000,1000 USD,A
+FAOSTAT,2024,"Rice, broken",Export value,4487.000000,1000 USD,A
+FAOSTAT,1961,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1962,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1963,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1964,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1965,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1966,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1967,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1968,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1969,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1970,"Rice, milled",Import quantity,1053.000000,t,A
+FAOSTAT,1971,"Rice, milled",Import quantity,17643.000000,t,A
+FAOSTAT,1972,"Rice, milled",Import quantity,58096.000000,t,A
+FAOSTAT,1973,"Rice, milled",Import quantity,105354.000000,t,A
+FAOSTAT,1974,"Rice, milled",Import quantity,200000.000000,t,A
+FAOSTAT,1975,"Rice, milled",Import quantity,80000.000000,t,X
+FAOSTAT,1976,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1977,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1978,"Rice, milled",Import quantity,0.000000,t,A
+FAOSTAT,1979,"Rice, milled",Import quantity,200000.000000,t,X
+FAOSTAT,1980,"Rice, milled",Import quantity,138500.000000,t,I
+FAOSTAT,1981,"Rice, milled",Import quantity,131600.000000,t,X
+FAOSTAT,1982,"Rice, milled",Import quantity,145400.000000,t,X
+FAOSTAT,1983,"Rice, milled",Import quantity,71500.000000,t,X
+FAOSTAT,1984,"Rice, milled",Import quantity,100000.000000,t,X
+FAOSTAT,1985,"Rice, milled",Import quantity,55000.000000,t,X
+FAOSTAT,1986,"Rice, milled",Import quantity,80000.000000,t,X
+FAOSTAT,1987,"Rice, milled",Import quantity,80000.000000,t,X
+FAOSTAT,1988,"Rice, milled",Import quantity,105000.000000,t,X
+FAOSTAT,1989,"Rice, milled",Import quantity,38400.000000,t,A
+FAOSTAT,1990,"Rice, milled",Import quantity,25800.000000,t,A
+FAOSTAT,1991,"Rice, milled",Import quantity,20000.000000,t,A
+FAOSTAT,1992,"Rice, milled",Import quantity,81000.000000,t,X
+FAOSTAT,1993,"Rice, milled",Import quantity,84000.000000,t,X
+FAOSTAT,1994,"Rice, milled",Import quantity,51000.000000,t,X
+FAOSTAT,1995,"Rice, milled",Import quantity,81000.000000,t,X
+FAOSTAT,1996,"Rice, milled",Import quantity,25966.000000,t,A
+FAOSTAT,1997,"Rice, milled",Import quantity,27600.000000,t,X
+FAOSTAT,1998,"Rice, milled",Import quantity,39200.000000,t,X
+FAOSTAT,1999,"Rice, milled",Import quantity,36400.000000,t,X
+FAOSTAT,2000,"Rice, milled",Import quantity,37274.000000,t,A
+FAOSTAT,2001,"Rice, milled",Import quantity,31403.000000,t,A
+FAOSTAT,2002,"Rice, milled",Import quantity,56355.000000,t,A
+FAOSTAT,2003,"Rice, milled",Import quantity,56960.000000,t,A
+FAOSTAT,2004,"Rice, milled",Import quantity,75458.000000,t,A
+FAOSTAT,2005,"Rice, milled",Import quantity,7594.000000,t,X
+FAOSTAT,2006,"Rice, milled",Import quantity,1856.000000,t,X
+FAOSTAT,2007,"Rice, milled",Import quantity,11965.000000,t,X
+FAOSTAT,2008,"Rice, milled",Import quantity,7574.000000,t,X
+FAOSTAT,2009,"Rice, milled",Import quantity,6919.000000,t,X
+FAOSTAT,2010,"Rice, milled",Import quantity,8775.000000,t,X
+FAOSTAT,2011,"Rice, milled",Import quantity,10474.000000,t,X
+FAOSTAT,2012,"Rice, milled",Import quantity,107119.000000,t,A
+FAOSTAT,2013,"Rice, milled",Import quantity,40506.000000,t,A
+FAOSTAT,2014,"Rice, milled",Import quantity,15579.170000,t,A
+FAOSTAT,2015,"Rice, milled",Import quantity,67266.070000,t,A
+FAOSTAT,2016,"Rice, milled",Import quantity,18976.920000,t,A
+FAOSTAT,2017,"Rice, milled",Import quantity,7872.970000,t,I
+FAOSTAT,2018,"Rice, milled",Import quantity,23861.070000,t,I
+FAOSTAT,2019,"Rice, milled",Import quantity,20352.090000,t,A
+FAOSTAT,2020,"Rice, milled",Import quantity,11674.550000,t,A
+FAOSTAT,2021,"Rice, milled",Import quantity,4759.680000,t,A
+FAOSTAT,2022,"Rice, milled",Import quantity,3536.620000,t,A
+FAOSTAT,2023,"Rice, milled",Import quantity,2084.520000,t,A
+FAOSTAT,2024,"Rice, milled",Import quantity,2757.630000,t,A
+FAOSTAT,1961,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1962,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1963,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1964,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1965,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1966,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1967,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1968,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1969,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1970,"Rice, milled",Import value,97.000000,1000 USD,A
+FAOSTAT,1971,"Rice, milled",Import value,1840.000000,1000 USD,A
+FAOSTAT,1972,"Rice, milled",Import value,11303.000000,1000 USD,A
+FAOSTAT,1973,"Rice, milled",Import value,25463.000000,1000 USD,A
+FAOSTAT,1974,"Rice, milled",Import value,70000.000000,1000 USD,A
+FAOSTAT,1975,"Rice, milled",Import value,35000.000000,1000 USD,X
+FAOSTAT,1976,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1977,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1978,"Rice, milled",Import value,0.000000,1000 USD,A
+FAOSTAT,1979,"Rice, milled",Import value,60000.000000,1000 USD,X
+FAOSTAT,1980,"Rice, milled",Import value,45700.000000,1000 USD,I
+FAOSTAT,1981,"Rice, milled",Import value,46000.000000,1000 USD,I
+FAOSTAT,1982,"Rice, milled",Import value,44000.000000,1000 USD,I
+FAOSTAT,1983,"Rice, milled",Import value,20000.000000,1000 USD,I
+FAOSTAT,1984,"Rice, milled",Import value,30000.000000,1000 USD,I
+FAOSTAT,1985,"Rice, milled",Import value,16000.000000,1000 USD,I
+FAOSTAT,1986,"Rice, milled",Import value,22000.000000,1000 USD,I
+FAOSTAT,1987,"Rice, milled",Import value,20000.000000,1000 USD,I
+FAOSTAT,1988,"Rice, milled",Import value,31000.000000,1000 USD,I
+FAOSTAT,1989,"Rice, milled",Import value,12300.000000,1000 USD,I
+FAOSTAT,1990,"Rice, milled",Import value,8000.000000,1000 USD,I
+FAOSTAT,1991,"Rice, milled",Import value,6300.000000,1000 USD,I
+FAOSTAT,1992,"Rice, milled",Import value,22000.000000,1000 USD,X
+FAOSTAT,1993,"Rice, milled",Import value,25000.000000,1000 USD,X
+FAOSTAT,1994,"Rice, milled",Import value,14500.000000,1000 USD,X
+FAOSTAT,1995,"Rice, milled",Import value,24500.000000,1000 USD,X
+FAOSTAT,1996,"Rice, milled",Import value,7566.000000,1000 USD,A
+FAOSTAT,1997,"Rice, milled",Import value,2800.000000,1000 USD,X
+FAOSTAT,1998,"Rice, milled",Import value,7400.000000,1000 USD,X
+FAOSTAT,1999,"Rice, milled",Import value,7900.000000,1000 USD,X
+FAOSTAT,2000,"Rice, milled",Import value,4794.000000,1000 USD,A
+FAOSTAT,2001,"Rice, milled",Import value,3003.000000,1000 USD,A
+FAOSTAT,2002,"Rice, milled",Import value,8624.000000,1000 USD,A
+FAOSTAT,2003,"Rice, milled",Import value,7116.000000,1000 USD,A
+FAOSTAT,2004,"Rice, milled",Import value,12700.000000,1000 USD,A
+FAOSTAT,2005,"Rice, milled",Import value,900.000000,1000 USD,I
+FAOSTAT,2006,"Rice, milled",Import value,708.000000,1000 USD,X
+FAOSTAT,2007,"Rice, milled",Import value,5400.000000,1000 USD,I
+FAOSTAT,2008,"Rice, milled",Import value,2700.000000,1000 USD,I
+FAOSTAT,2009,"Rice, milled",Import value,2810.000000,1000 USD,I
+FAOSTAT,2010,"Rice, milled",Import value,2000.000000,1000 USD,I
+FAOSTAT,2011,"Rice, milled",Import value,3800.000000,1000 USD,I
+FAOSTAT,2012,"Rice, milled",Import value,13679.000000,1000 USD,A
+FAOSTAT,2013,"Rice, milled",Import value,5685.000000,1000 USD,A
+FAOSTAT,2014,"Rice, milled",Import value,3005.000000,1000 USD,A
+FAOSTAT,2015,"Rice, milled",Import value,10857.000000,1000 USD,A
+FAOSTAT,2016,"Rice, milled",Import value,6430.000000,1000 USD,A
+FAOSTAT,2017,"Rice, milled",Import value,2794.000000,1000 USD,A
+FAOSTAT,2018,"Rice, milled",Import value,8920.000000,1000 USD,A
+FAOSTAT,2019,"Rice, milled",Import value,7804.000000,1000 USD,A
+FAOSTAT,2020,"Rice, milled",Import value,4683.000000,1000 USD,A
+FAOSTAT,2021,"Rice, milled",Import value,1989.000000,1000 USD,A
+FAOSTAT,2022,"Rice, milled",Import value,1351.000000,1000 USD,A
+FAOSTAT,2023,"Rice, milled",Import value,849.000000,1000 USD,A
+FAOSTAT,2024,"Rice, milled",Import value,1379.000000,1000 USD,A
+FAOSTAT,1961,"Rice, milled",Export quantity,239100.000000,t,A
+FAOSTAT,1962,"Rice, milled",Export quantity,131200.000000,t,A
+FAOSTAT,1963,"Rice, milled",Export quantity,377900.000000,t,A
+FAOSTAT,1964,"Rice, milled",Export quantity,491400.000000,t,A
+FAOSTAT,1965,"Rice, milled",Export quantity,472900.000000,t,A
+FAOSTAT,1966,"Rice, milled",Export quantity,165589.000000,t,A
+FAOSTAT,1967,"Rice, milled",Export quantity,200330.000000,t,A
+FAOSTAT,1968,"Rice, milled",Export quantity,193946.000000,t,A
+FAOSTAT,1969,"Rice, milled",Export quantity,90601.000000,t,A
+FAOSTAT,1970,"Rice, milled",Export quantity,177688.000000,t,A
+FAOSTAT,1971,"Rice, milled",Export quantity,31108.000000,t,A
+FAOSTAT,1972,"Rice, milled",Export quantity,8199.000000,t,A
+FAOSTAT,1973,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1974,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1975,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1976,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1977,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1978,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1979,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1980,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1981,"Rice, milled",Export quantity,26420.000000,t,A
+FAOSTAT,1982,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1983,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1984,"Rice, milled",Export quantity,1000.000000,t,A
+FAOSTAT,1985,"Rice, milled",Export quantity,3935.000000,t,A
+FAOSTAT,1986,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1987,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1988,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1989,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1990,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1991,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1992,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1993,"Rice, milled",Export quantity,0.000000,t,A
+FAOSTAT,1994,"Rice, milled",Export quantity,0.000000,t,E
+FAOSTAT,1995,"Rice, milled",Export quantity,0.000000,t,E
+FAOSTAT,1996,"Rice, milled",Export quantity,5625.000000,t,A
+FAOSTAT,1997,"Rice, milled",Export quantity,3600.000000,t,X
+FAOSTAT,1998,"Rice, milled",Export quantity,600.000000,t,X
+FAOSTAT,1999,"Rice, milled",Export quantity,2200.000000,t,X
+FAOSTAT,2000,"Rice, milled",Export quantity,4860.000000,t,A
+FAOSTAT,2001,"Rice, milled",Export quantity,7020.000000,t,A
+FAOSTAT,2002,"Rice, milled",Export quantity,3846.000000,t,X
+FAOSTAT,2003,"Rice, milled",Export quantity,2283.000000,t,A
+FAOSTAT,2004,"Rice, milled",Export quantity,5013.000000,t,A
+FAOSTAT,2005,"Rice, milled",Export quantity,1384.000000,t,X
+FAOSTAT,2006,"Rice, milled",Export quantity,3444.000000,t,X
+FAOSTAT,2007,"Rice, milled",Export quantity,1170.000000,t,X
+FAOSTAT,2008,"Rice, milled",Export quantity,4299.000000,t,X
+FAOSTAT,2009,"Rice, milled",Export quantity,12448.000000,t,X
+FAOSTAT,2010,"Rice, milled",Export quantity,48202.000000,t,A
+FAOSTAT,2011,"Rice, milled",Export quantity,167570.000000,t,A
+FAOSTAT,2012,"Rice, milled",Export quantity,194366.000000,t,A
+FAOSTAT,2013,"Rice, milled",Export quantity,357076.000000,t,A
+FAOSTAT,2014,"Rice, milled",Export quantity,340710.210000,t,A
+FAOSTAT,2015,"Rice, milled",Export quantity,461013.600000,t,A
+FAOSTAT,2016,"Rice, milled",Export quantity,525583.840000,t,A
+FAOSTAT,2017,"Rice, milled",Export quantity,573427.280000,t,I
+FAOSTAT,2018,"Rice, milled",Export quantity,631994.600000,t,I
+FAOSTAT,2019,"Rice, milled",Export quantity,546722.050000,t,A
+FAOSTAT,2020,"Rice, milled",Export quantity,638202.050000,t,A
+FAOSTAT,2021,"Rice, milled",Export quantity,623477.750000,t,A
+FAOSTAT,2022,"Rice, milled",Export quantity,629303.920000,t,A
+FAOSTAT,2023,"Rice, milled",Export quantity,647349.920000,t,A
+FAOSTAT,2024,"Rice, milled",Export quantity,639439.520000,t,A
+FAOSTAT,1961,"Rice, milled",Export value,22370.000000,1000 USD,A
+FAOSTAT,1962,"Rice, milled",Export value,12980.000000,1000 USD,A
+FAOSTAT,1963,"Rice, milled",Export value,43520.000000,1000 USD,A
+FAOSTAT,1964,"Rice, milled",Export value,57520.000000,1000 USD,A
+FAOSTAT,1965,"Rice, milled",Export value,53050.000000,1000 USD,A
+FAOSTAT,1966,"Rice, milled",Export value,22464.000000,1000 USD,A
+FAOSTAT,1967,"Rice, milled",Export value,35746.000000,1000 USD,A
+FAOSTAT,1968,"Rice, milled",Export value,35671.000000,1000 USD,A
+FAOSTAT,1969,"Rice, milled",Export value,11485.000000,1000 USD,A
+FAOSTAT,1970,"Rice, milled",Export value,16100.000000,1000 USD,A
+FAOSTAT,1971,"Rice, milled",Export value,1845.000000,1000 USD,A
+FAOSTAT,1972,"Rice, milled",Export value,438.000000,1000 USD,A
+FAOSTAT,1973,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1974,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1975,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1976,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1977,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1978,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1979,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1980,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1981,"Rice, milled",Export value,9250.000000,1000 USD,A
+FAOSTAT,1982,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1983,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1984,"Rice, milled",Export value,264.000000,1000 USD,A
+FAOSTAT,1985,"Rice, milled",Export value,1040.000000,1000 USD,I
+FAOSTAT,1986,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1987,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1988,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1989,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1990,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1991,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1992,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1993,"Rice, milled",Export value,0.000000,1000 USD,A
+FAOSTAT,1994,"Rice, milled",Export value,0.000000,1000 USD,E
+FAOSTAT,1995,"Rice, milled",Export value,0.000000,1000 USD,E
+FAOSTAT,1996,"Rice, milled",Export value,925.000000,1000 USD,A
+FAOSTAT,1997,"Rice, milled",Export value,950.000000,1000 USD,X
+FAOSTAT,1998,"Rice, milled",Export value,150.000000,1000 USD,X
+FAOSTAT,1999,"Rice, milled",Export value,450.000000,1000 USD,X
+FAOSTAT,2000,"Rice, milled",Export value,489.000000,1000 USD,A
+FAOSTAT,2001,"Rice, milled",Export value,2386.000000,1000 USD,A
+FAOSTAT,2002,"Rice, milled",Export value,1691.000000,1000 USD,X
+FAOSTAT,2003,"Rice, milled",Export value,639.000000,1000 USD,A
+FAOSTAT,2004,"Rice, milled",Export value,1889.000000,1000 USD,A
+FAOSTAT,2005,"Rice, milled",Export value,585.000000,1000 USD,X
+FAOSTAT,2006,"Rice, milled",Export value,1827.000000,1000 USD,X
+FAOSTAT,2007,"Rice, milled",Export value,687.000000,1000 USD,X
+FAOSTAT,2008,"Rice, milled",Export value,2493.000000,1000 USD,X
+FAOSTAT,2009,"Rice, milled",Export value,9289.000000,1000 USD,X
+FAOSTAT,2010,"Rice, milled",Export value,32694.000000,1000 USD,A
+FAOSTAT,2011,"Rice, milled",Export value,104674.000000,1000 USD,A
+FAOSTAT,2012,"Rice, milled",Export value,139687.000000,1000 USD,A
+FAOSTAT,2013,"Rice, milled",Export value,258022.000000,1000 USD,A
+FAOSTAT,2014,"Rice, milled",Export value,228999.000000,1000 USD,A
+FAOSTAT,2015,"Rice, milled",Export value,282985.000000,1000 USD,A
+FAOSTAT,2016,"Rice, milled",Export value,303544.000000,1000 USD,A
+FAOSTAT,2017,"Rice, milled",Export value,338296.000000,1000 USD,A
+FAOSTAT,2018,"Rice, milled",Export value,407299.000000,1000 USD,A
+FAOSTAT,2019,"Rice, milled",Export value,415333.000000,1000 USD,A
+FAOSTAT,2020,"Rice, milled",Export value,460358.000000,1000 USD,A
+FAOSTAT,2021,"Rice, milled",Export value,414898.000000,1000 USD,A
+FAOSTAT,2022,"Rice, milled",Export value,406292.000000,1000 USD,A
+FAOSTAT,2023,"Rice, milled",Export value,454303.000000,1000 USD,A
+FAOSTAT,2024,"Rice, milled",Export value,482185.000000,1000 USD,A
+FAOSTAT,1961,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1962,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1963,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1964,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1965,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1966,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1967,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1968,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1969,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1970,"Rice, paddy (rice milled equivalent)",Import quantity,1053.000000,t,E
+FAOSTAT,1971,"Rice, paddy (rice milled equivalent)",Import quantity,17643.000000,t,E
+FAOSTAT,1972,"Rice, paddy (rice milled equivalent)",Import quantity,58096.000000,t,E
+FAOSTAT,1973,"Rice, paddy (rice milled equivalent)",Import quantity,105354.000000,t,E
+FAOSTAT,1974,"Rice, paddy (rice milled equivalent)",Import quantity,200000.000000,t,E
+FAOSTAT,1975,"Rice, paddy (rice milled equivalent)",Import quantity,80000.000000,t,E
+FAOSTAT,1976,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1977,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1978,"Rice, paddy (rice milled equivalent)",Import quantity,0.000000,t,A
+FAOSTAT,1979,"Rice, paddy (rice milled equivalent)",Import quantity,200000.000000,t,E
+FAOSTAT,1980,"Rice, paddy (rice milled equivalent)",Import quantity,138500.000000,t,E
+FAOSTAT,1981,"Rice, paddy (rice milled equivalent)",Import quantity,131600.000000,t,E
+FAOSTAT,1982,"Rice, paddy (rice milled equivalent)",Import quantity,145400.000000,t,E
+FAOSTAT,1983,"Rice, paddy (rice milled equivalent)",Import quantity,71500.000000,t,E
+FAOSTAT,1984,"Rice, paddy (rice milled equivalent)",Import quantity,100000.000000,t,E
+FAOSTAT,1985,"Rice, paddy (rice milled equivalent)",Import quantity,55000.000000,t,E
+FAOSTAT,1986,"Rice, paddy (rice milled equivalent)",Import quantity,80000.000000,t,E
+FAOSTAT,1987,"Rice, paddy (rice milled equivalent)",Import quantity,80000.000000,t,E
+FAOSTAT,1988,"Rice, paddy (rice milled equivalent)",Import quantity,105000.000000,t,E
+FAOSTAT,1989,"Rice, paddy (rice milled equivalent)",Import quantity,38400.000000,t,E
+FAOSTAT,1990,"Rice, paddy (rice milled equivalent)",Import quantity,25800.000000,t,E
+FAOSTAT,1991,"Rice, paddy (rice milled equivalent)",Import quantity,20000.000000,t,E
+FAOSTAT,1992,"Rice, paddy (rice milled equivalent)",Import quantity,81000.000000,t,E
+FAOSTAT,1993,"Rice, paddy (rice milled equivalent)",Import quantity,84000.000000,t,E
+FAOSTAT,1994,"Rice, paddy (rice milled equivalent)",Import quantity,51000.000000,t,E
+FAOSTAT,1995,"Rice, paddy (rice milled equivalent)",Import quantity,81000.000000,t,E
+FAOSTAT,1996,"Rice, paddy (rice milled equivalent)",Import quantity,25966.000000,t,E
+FAOSTAT,1997,"Rice, paddy (rice milled equivalent)",Import quantity,27600.000000,t,E
+FAOSTAT,1998,"Rice, paddy (rice milled equivalent)",Import quantity,62020.000000,t,E
+FAOSTAT,1999,"Rice, paddy (rice milled equivalent)",Import quantity,53731.000000,t,E
+FAOSTAT,2000,"Rice, paddy (rice milled equivalent)",Import quantity,62550.050000,t,A
+FAOSTAT,2001,"Rice, paddy (rice milled equivalent)",Import quantity,45963.050000,t,A
+FAOSTAT,2002,"Rice, paddy (rice milled equivalent)",Import quantity,68740.550000,t,A
+FAOSTAT,2003,"Rice, paddy (rice milled equivalent)",Import quantity,62164.000000,t,A
+FAOSTAT,2004,"Rice, paddy (rice milled equivalent)",Import quantity,75640.900000,t,A
+FAOSTAT,2005,"Rice, paddy (rice milled equivalent)",Import quantity,40209.000000,t,X
+FAOSTAT,2006,"Rice, paddy (rice milled equivalent)",Import quantity,32921.000000,t,X
+FAOSTAT,2007,"Rice, paddy (rice milled equivalent)",Import quantity,48895.000000,t,E
+FAOSTAT,2008,"Rice, paddy (rice milled equivalent)",Import quantity,27600.000000,t,E
+FAOSTAT,2009,"Rice, paddy (rice milled equivalent)",Import quantity,19794.000000,t,E
+FAOSTAT,2010,"Rice, paddy (rice milled equivalent)",Import quantity,70986.700000,t,E
+FAOSTAT,2011,"Rice, paddy (rice milled equivalent)",Import quantity,19324.200000,t,E
+FAOSTAT,2012,"Rice, paddy (rice milled equivalent)",Import quantity,115886.500000,t,A
+FAOSTAT,2013,"Rice, paddy (rice milled equivalent)",Import quantity,44682.650000,t,A
+FAOSTAT,2014,"Rice, paddy (rice milled equivalent)",Import quantity,23847.580000,t,A
+FAOSTAT,2015,"Rice, paddy (rice milled equivalent)",Import quantity,67552.420000,t,A
+FAOSTAT,2016,"Rice, paddy (rice milled equivalent)",Import quantity,26620.630000,t,A
+FAOSTAT,2017,"Rice, paddy (rice milled equivalent)",Import quantity,9745.920000,t,E
+FAOSTAT,2018,"Rice, paddy (rice milled equivalent)",Import quantity,27139.640000,t,E
+FAOSTAT,2019,"Rice, paddy (rice milled equivalent)",Import quantity,22878.650000,t,A
+FAOSTAT,2020,"Rice, paddy (rice milled equivalent)",Import quantity,16827.390000,t,A
+FAOSTAT,2021,"Rice, paddy (rice milled equivalent)",Import quantity,9990.750000,t,A
+FAOSTAT,2022,"Rice, paddy (rice milled equivalent)",Import quantity,6821.790000,t,A
+FAOSTAT,2023,"Rice, paddy (rice milled equivalent)",Import quantity,15309.590000,t,A
+FAOSTAT,2024,"Rice, paddy (rice milled equivalent)",Import quantity,8344.990000,t,A
+FAOSTAT,1961,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1962,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1963,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1964,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1965,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1966,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1967,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1968,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1969,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1970,"Rice, paddy (rice milled equivalent)",Import value,97.000000,1000 USD,A
+FAOSTAT,1971,"Rice, paddy (rice milled equivalent)",Import value,1840.000000,1000 USD,A
+FAOSTAT,1972,"Rice, paddy (rice milled equivalent)",Import value,11303.000000,1000 USD,A
+FAOSTAT,1973,"Rice, paddy (rice milled equivalent)",Import value,25463.000000,1000 USD,A
+FAOSTAT,1974,"Rice, paddy (rice milled equivalent)",Import value,70000.000000,1000 USD,A
+FAOSTAT,1975,"Rice, paddy (rice milled equivalent)",Import value,35000.000000,1000 USD,X
+FAOSTAT,1976,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1977,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1978,"Rice, paddy (rice milled equivalent)",Import value,0.000000,1000 USD,A
+FAOSTAT,1979,"Rice, paddy (rice milled equivalent)",Import value,60000.000000,1000 USD,X
+FAOSTAT,1980,"Rice, paddy (rice milled equivalent)",Import value,45700.000000,1000 USD,E
+FAOSTAT,1981,"Rice, paddy (rice milled equivalent)",Import value,46000.000000,1000 USD,E
+FAOSTAT,1982,"Rice, paddy (rice milled equivalent)",Import value,44000.000000,1000 USD,E
+FAOSTAT,1983,"Rice, paddy (rice milled equivalent)",Import value,20000.000000,1000 USD,E
+FAOSTAT,1984,"Rice, paddy (rice milled equivalent)",Import value,30000.000000,1000 USD,E
+FAOSTAT,1985,"Rice, paddy (rice milled equivalent)",Import value,16000.000000,1000 USD,E
+FAOSTAT,1986,"Rice, paddy (rice milled equivalent)",Import value,22000.000000,1000 USD,E
+FAOSTAT,1987,"Rice, paddy (rice milled equivalent)",Import value,20000.000000,1000 USD,E
+FAOSTAT,1988,"Rice, paddy (rice milled equivalent)",Import value,31000.000000,1000 USD,E
+FAOSTAT,1989,"Rice, paddy (rice milled equivalent)",Import value,12300.000000,1000 USD,E
+FAOSTAT,1990,"Rice, paddy (rice milled equivalent)",Import value,8000.000000,1000 USD,E
+FAOSTAT,1991,"Rice, paddy (rice milled equivalent)",Import value,6300.000000,1000 USD,E
+FAOSTAT,1992,"Rice, paddy (rice milled equivalent)",Import value,22000.000000,1000 USD,X
+FAOSTAT,1993,"Rice, paddy (rice milled equivalent)",Import value,25000.000000,1000 USD,X
+FAOSTAT,1994,"Rice, paddy (rice milled equivalent)",Import value,14500.000000,1000 USD,X
+FAOSTAT,1995,"Rice, paddy (rice milled equivalent)",Import value,24500.000000,1000 USD,X
+FAOSTAT,1996,"Rice, paddy (rice milled equivalent)",Import value,7566.000000,1000 USD,A
+FAOSTAT,1997,"Rice, paddy (rice milled equivalent)",Import value,2800.000000,1000 USD,X
+FAOSTAT,1998,"Rice, paddy (rice milled equivalent)",Import value,12438.000000,1000 USD,X
+FAOSTAT,1999,"Rice, paddy (rice milled equivalent)",Import value,11783.000000,1000 USD,X
+FAOSTAT,2000,"Rice, paddy (rice milled equivalent)",Import value,11414.000000,1000 USD,A
+FAOSTAT,2001,"Rice, paddy (rice milled equivalent)",Import value,5884.000000,1000 USD,A
+FAOSTAT,2002,"Rice, paddy (rice milled equivalent)",Import value,11031.000000,1000 USD,A
+FAOSTAT,2003,"Rice, paddy (rice milled equivalent)",Import value,8010.000000,1000 USD,A
+FAOSTAT,2004,"Rice, paddy (rice milled equivalent)",Import value,12750.000000,1000 USD,A
+FAOSTAT,2005,"Rice, paddy (rice milled equivalent)",Import value,7235.000000,1000 USD,E
+FAOSTAT,2006,"Rice, paddy (rice milled equivalent)",Import value,7342.000000,1000 USD,X
+FAOSTAT,2007,"Rice, paddy (rice milled equivalent)",Import value,14298.000000,1000 USD,E
+FAOSTAT,2008,"Rice, paddy (rice milled equivalent)",Import value,7700.000000,1000 USD,E
+FAOSTAT,2009,"Rice, paddy (rice milled equivalent)",Import value,7188.000000,1000 USD,E
+FAOSTAT,2010,"Rice, paddy (rice milled equivalent)",Import value,55913.000000,1000 USD,E
+FAOSTAT,2011,"Rice, paddy (rice milled equivalent)",Import value,7617.000000,1000 USD,E
+FAOSTAT,2012,"Rice, paddy (rice milled equivalent)",Import value,16046.000000,1000 USD,A
+FAOSTAT,2013,"Rice, paddy (rice milled equivalent)",Import value,7607.000000,1000 USD,A
+FAOSTAT,2014,"Rice, paddy (rice milled equivalent)",Import value,8167.000000,1000 USD,A
+FAOSTAT,2015,"Rice, paddy (rice milled equivalent)",Import value,10995.000000,1000 USD,A
+FAOSTAT,2016,"Rice, paddy (rice milled equivalent)",Import value,9677.000000,1000 USD,A
+FAOSTAT,2017,"Rice, paddy (rice milled equivalent)",Import value,3837.000000,1000 USD,A
+FAOSTAT,2018,"Rice, paddy (rice milled equivalent)",Import value,10912.000000,1000 USD,A
+FAOSTAT,2019,"Rice, paddy (rice milled equivalent)",Import value,9261.000000,1000 USD,A
+FAOSTAT,2020,"Rice, paddy (rice milled equivalent)",Import value,7114.000000,1000 USD,A
+FAOSTAT,2021,"Rice, paddy (rice milled equivalent)",Import value,5124.000000,1000 USD,A
+FAOSTAT,2022,"Rice, paddy (rice milled equivalent)",Import value,3483.000000,1000 USD,A
+FAOSTAT,2023,"Rice, paddy (rice milled equivalent)",Import value,7275.000000,1000 USD,A
+FAOSTAT,2024,"Rice, paddy (rice milled equivalent)",Import value,6089.000000,1000 USD,A
+FAOSTAT,1961,"Rice, paddy (rice milled equivalent)",Export quantity,239100.000000,t,E
+FAOSTAT,1962,"Rice, paddy (rice milled equivalent)",Export quantity,131200.000000,t,E
+FAOSTAT,1963,"Rice, paddy (rice milled equivalent)",Export quantity,377900.000000,t,E
+FAOSTAT,1964,"Rice, paddy (rice milled equivalent)",Export quantity,491400.000000,t,E
+FAOSTAT,1965,"Rice, paddy (rice milled equivalent)",Export quantity,472900.000000,t,E
+FAOSTAT,1966,"Rice, paddy (rice milled equivalent)",Export quantity,165589.000000,t,E
+FAOSTAT,1967,"Rice, paddy (rice milled equivalent)",Export quantity,200330.000000,t,E
+FAOSTAT,1968,"Rice, paddy (rice milled equivalent)",Export quantity,193946.000000,t,E
+FAOSTAT,1969,"Rice, paddy (rice milled equivalent)",Export quantity,90601.000000,t,E
+FAOSTAT,1970,"Rice, paddy (rice milled equivalent)",Export quantity,177688.000000,t,E
+FAOSTAT,1971,"Rice, paddy (rice milled equivalent)",Export quantity,31108.000000,t,E
+FAOSTAT,1972,"Rice, paddy (rice milled equivalent)",Export quantity,8199.000000,t,E
+FAOSTAT,1973,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1974,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1975,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1976,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1977,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1978,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1979,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1980,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1981,"Rice, paddy (rice milled equivalent)",Export quantity,26420.000000,t,E
+FAOSTAT,1982,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1983,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1984,"Rice, paddy (rice milled equivalent)",Export quantity,1000.000000,t,E
+FAOSTAT,1985,"Rice, paddy (rice milled equivalent)",Export quantity,3935.000000,t,E
+FAOSTAT,1986,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1987,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1988,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1989,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1990,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1991,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1992,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1993,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,A
+FAOSTAT,1994,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,E
+FAOSTAT,1995,"Rice, paddy (rice milled equivalent)",Export quantity,0.000000,t,E
+FAOSTAT,1996,"Rice, paddy (rice milled equivalent)",Export quantity,5625.000000,t,E
+FAOSTAT,1997,"Rice, paddy (rice milled equivalent)",Export quantity,3600.000000,t,E
+FAOSTAT,1998,"Rice, paddy (rice milled equivalent)",Export quantity,700.000000,t,E
+FAOSTAT,1999,"Rice, paddy (rice milled equivalent)",Export quantity,3439.000000,t,E
+FAOSTAT,2000,"Rice, paddy (rice milled equivalent)",Export quantity,6371.600000,t,A
+FAOSTAT,2001,"Rice, paddy (rice milled equivalent)",Export quantity,7020.000000,t,A
+FAOSTAT,2002,"Rice, paddy (rice milled equivalent)",Export quantity,3846.000000,t,E
+FAOSTAT,2003,"Rice, paddy (rice milled equivalent)",Export quantity,2283.000000,t,A
+FAOSTAT,2004,"Rice, paddy (rice milled equivalent)",Export quantity,5176.800000,t,A
+FAOSTAT,2005,"Rice, paddy (rice milled equivalent)",Export quantity,2318.400000,t,E
+FAOSTAT,2006,"Rice, paddy (rice milled equivalent)",Export quantity,5230.200000,t,E
+FAOSTAT,2007,"Rice, paddy (rice milled equivalent)",Export quantity,2976.800000,t,E
+FAOSTAT,2008,"Rice, paddy (rice milled equivalent)",Export quantity,5535.800000,t,E
+FAOSTAT,2009,"Rice, paddy (rice milled equivalent)",Export quantity,17219.400000,t,E
+FAOSTAT,2010,"Rice, paddy (rice milled equivalent)",Export quantity,51177.700000,t,A
+FAOSTAT,2011,"Rice, paddy (rice milled equivalent)",Export quantity,174045.400000,t,A
+FAOSTAT,2012,"Rice, paddy (rice milled equivalent)",Export quantity,196617.500000,t,A
+FAOSTAT,2013,"Rice, paddy (rice milled equivalent)",Export quantity,361246.200000,t,A
+FAOSTAT,2014,"Rice, paddy (rice milled equivalent)",Export quantity,347231.210000,t,A
+FAOSTAT,2015,"Rice, paddy (rice milled equivalent)",Export quantity,465702.870000,t,A
+FAOSTAT,2016,"Rice, paddy (rice milled equivalent)",Export quantity,529887.690000,t,A
+FAOSTAT,2017,"Rice, paddy (rice milled equivalent)",Export quantity,578794.610000,t,E
+FAOSTAT,2018,"Rice, paddy (rice milled equivalent)",Export quantity,638285.110000,t,E
+FAOSTAT,2019,"Rice, paddy (rice milled equivalent)",Export quantity,554968.790000,t,A
+FAOSTAT,2020,"Rice, paddy (rice milled equivalent)",Export quantity,653052.340000,t,A
+FAOSTAT,2021,"Rice, paddy (rice milled equivalent)",Export quantity,635576.270000,t,A
+FAOSTAT,2022,"Rice, paddy (rice milled equivalent)",Export quantity,641174.650000,t,A
+FAOSTAT,2023,"Rice, paddy (rice milled equivalent)",Export quantity,1395139.650000,t,A
+FAOSTAT,2024,"Rice, paddy (rice milled equivalent)",Export quantity,3908578.630000,t,A
+FAOSTAT,1961,"Rice, paddy (rice milled equivalent)",Export value,22370.000000,1000 USD,A
+FAOSTAT,1962,"Rice, paddy (rice milled equivalent)",Export value,12980.000000,1000 USD,A
+FAOSTAT,1963,"Rice, paddy (rice milled equivalent)",Export value,43520.000000,1000 USD,A
+FAOSTAT,1964,"Rice, paddy (rice milled equivalent)",Export value,57520.000000,1000 USD,A
+FAOSTAT,1965,"Rice, paddy (rice milled equivalent)",Export value,53050.000000,1000 USD,A
+FAOSTAT,1966,"Rice, paddy (rice milled equivalent)",Export value,22464.000000,1000 USD,A
+FAOSTAT,1967,"Rice, paddy (rice milled equivalent)",Export value,35746.000000,1000 USD,A
+FAOSTAT,1968,"Rice, paddy (rice milled equivalent)",Export value,35671.000000,1000 USD,A
+FAOSTAT,1969,"Rice, paddy (rice milled equivalent)",Export value,11485.000000,1000 USD,A
+FAOSTAT,1970,"Rice, paddy (rice milled equivalent)",Export value,16100.000000,1000 USD,A
+FAOSTAT,1971,"Rice, paddy (rice milled equivalent)",Export value,1845.000000,1000 USD,A
+FAOSTAT,1972,"Rice, paddy (rice milled equivalent)",Export value,438.000000,1000 USD,A
+FAOSTAT,1973,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1974,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1975,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1976,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1977,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1978,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1979,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1980,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1981,"Rice, paddy (rice milled equivalent)",Export value,9250.000000,1000 USD,A
+FAOSTAT,1982,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1983,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1984,"Rice, paddy (rice milled equivalent)",Export value,264.000000,1000 USD,A
+FAOSTAT,1985,"Rice, paddy (rice milled equivalent)",Export value,1040.000000,1000 USD,E
+FAOSTAT,1986,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1987,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1988,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1989,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1990,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1991,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1992,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1993,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,A
+FAOSTAT,1994,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,E
+FAOSTAT,1995,"Rice, paddy (rice milled equivalent)",Export value,0.000000,1000 USD,E
+FAOSTAT,1996,"Rice, paddy (rice milled equivalent)",Export value,925.000000,1000 USD,A
+FAOSTAT,1997,"Rice, paddy (rice milled equivalent)",Export value,950.000000,1000 USD,X
+FAOSTAT,1998,"Rice, paddy (rice milled equivalent)",Export value,173.000000,1000 USD,X
+FAOSTAT,1999,"Rice, paddy (rice milled equivalent)",Export value,666.000000,1000 USD,X
+FAOSTAT,2000,"Rice, paddy (rice milled equivalent)",Export value,947.000000,1000 USD,A
+FAOSTAT,2001,"Rice, paddy (rice milled equivalent)",Export value,2386.000000,1000 USD,A
+FAOSTAT,2002,"Rice, paddy (rice milled equivalent)",Export value,1691.000000,1000 USD,E
+FAOSTAT,2003,"Rice, paddy (rice milled equivalent)",Export value,639.000000,1000 USD,A
+FAOSTAT,2004,"Rice, paddy (rice milled equivalent)",Export value,1924.000000,1000 USD,A
+FAOSTAT,2005,"Rice, paddy (rice milled equivalent)",Export value,956.000000,1000 USD,E
+FAOSTAT,2006,"Rice, paddy (rice milled equivalent)",Export value,2534.000000,1000 USD,E
+FAOSTAT,2007,"Rice, paddy (rice milled equivalent)",Export value,1493.000000,1000 USD,E
+FAOSTAT,2008,"Rice, paddy (rice milled equivalent)",Export value,3147.000000,1000 USD,E
+FAOSTAT,2009,"Rice, paddy (rice milled equivalent)",Export value,11493.000000,1000 USD,E
+FAOSTAT,2010,"Rice, paddy (rice milled equivalent)",Export value,34894.000000,1000 USD,A
+FAOSTAT,2011,"Rice, paddy (rice milled equivalent)",Export value,107917.000000,1000 USD,A
+FAOSTAT,2012,"Rice, paddy (rice milled equivalent)",Export value,140596.000000,1000 USD,A
+FAOSTAT,2013,"Rice, paddy (rice milled equivalent)",Export value,259968.000000,1000 USD,A
+FAOSTAT,2014,"Rice, paddy (rice milled equivalent)",Export value,231485.000000,1000 USD,A
+FAOSTAT,2015,"Rice, paddy (rice milled equivalent)",Export value,284905.000000,1000 USD,A
+FAOSTAT,2016,"Rice, paddy (rice milled equivalent)",Export value,305886.000000,1000 USD,A
+FAOSTAT,2017,"Rice, paddy (rice milled equivalent)",Export value,341217.000000,1000 USD,A
+FAOSTAT,2018,"Rice, paddy (rice milled equivalent)",Export value,410747.000000,1000 USD,A
+FAOSTAT,2019,"Rice, paddy (rice milled equivalent)",Export value,421108.000000,1000 USD,A
+FAOSTAT,2020,"Rice, paddy (rice milled equivalent)",Export value,470665.000000,1000 USD,A
+FAOSTAT,2021,"Rice, paddy (rice milled equivalent)",Export value,423207.000000,1000 USD,A
+FAOSTAT,2022,"Rice, paddy (rice milled equivalent)",Export value,415995.000000,1000 USD,A
+FAOSTAT,2023,"Rice, paddy (rice milled equivalent)",Export value,815034.000000,1000 USD,A
+FAOSTAT,2024,"Rice, paddy (rice milled equivalent)",Export value,1889425.000000,1000 USD,A
+UN Comtrade,2000,HS 1006,Imports,37273.656,t,
+UN Comtrade,2000,HS 1006,Imports,4794573.0,USD,
+UN Comtrade,2000,HS 1006,Exports,6164.5,t,
+UN Comtrade,2000,HS 1006,Exports,874032.0,USD,
+UN Comtrade,2000,HS 100630,Imports,37273.606,t,
+UN Comtrade,2000,HS 100630,Imports,4794519.0,USD,
+UN Comtrade,2000,HS 100630,Exports,4859.5,t,
+UN Comtrade,2000,HS 100630,Exports,488957.0,USD,
+UN Comtrade,2000,HS 100640,Imports,0.05,t,
+UN Comtrade,2000,HS 100640,Imports,53.0,USD,
+UN Comtrade,2000,HS 100640,Exports,1005.0,t,
+UN Comtrade,2000,HS 100640,Exports,285844.0,USD,
+UN Comtrade,2000,HS 100620,Exports,300.0,t,
+UN Comtrade,2000,HS 100620,Exports,99230.0,USD,
+UN Comtrade,2001,HS 1006,Imports,32405.446,t,
+UN Comtrade,2001,HS 1006,Imports,3125034.0,USD,
+UN Comtrade,2001,HS 1006,Exports,7020.05,t,
+UN Comtrade,2001,HS 1006,Exports,2387674.0,USD,
+UN Comtrade,2001,HS 100620,Imports,0.23,t,
+UN Comtrade,2001,HS 100620,Imports,41.0,USD,
+UN Comtrade,2001,HS 100630,Imports,31402.659,t,
+UN Comtrade,2001,HS 100630,Imports,3004356.0,USD,
+UN Comtrade,2001,HS 100630,Exports,7020.05,t,
+UN Comtrade,2001,HS 100630,Exports,2387674.0,USD,
+UN Comtrade,2001,HS 100640,Imports,1002.557,t,
+UN Comtrade,2001,HS 100640,Imports,120637.0,USD,
+UN Comtrade,2002,HS 1006,Imports,57229.791,t,
+UN Comtrade,2002,HS 1006,Imports,8888711.0,USD,
+UN Comtrade,2002,HS 1006,Exports,14390.806,t,
+UN Comtrade,2002,HS 1006,Exports,4463524.0,USD,
+UN Comtrade,2002,HS 100620,Imports,874.0,t,
+UN Comtrade,2002,HS 100620,Imports,264435.0,USD,
+UN Comtrade,2002,HS 100620,Exports,11684.05,t,
+UN Comtrade,2002,HS 100620,Exports,3842603.0,USD,
+UN Comtrade,2002,HS 100630,Imports,56354.524,t,
+UN Comtrade,2002,HS 100630,Imports,8624023.0,USD,
+UN Comtrade,2002,HS 100630,Exports,2706.756,t,
+UN Comtrade,2002,HS 100630,Exports,620921.0,USD,
+UN Comtrade,2002,HS 100640,Imports,1.267,t,
+UN Comtrade,2002,HS 100640,Imports,252.0,USD,
+UN Comtrade,2003,HS 1006,Imports,57959.841,t,
+UN Comtrade,2003,HS 1006,Imports,7279738.0,USD,
+UN Comtrade,2003,HS 1006,Exports,2282.785,t,
+UN Comtrade,2003,HS 1006,Exports,642819.0,USD,
+UN Comtrade,2003,HS 100620,Imports,1000.0,t,
+UN Comtrade,2003,HS 100620,Imports,115633.0,USD,
+UN Comtrade,2003,HS 100630,Imports,56959.841,t,
+UN Comtrade,2003,HS 100630,Imports,7164105.0,USD,
+UN Comtrade,2003,HS 100630,Exports,2282.785,t,
+UN Comtrade,2003,HS 100630,Exports,642819.0,USD,
+UN Comtrade,2004,HS 1006,Imports,50529.085,t,
+UN Comtrade,2004,HS 1006,Imports,8506063.0,USD,
+UN Comtrade,2004,HS 1006,Exports,5194.922,t,
+UN Comtrade,2004,HS 1006,Exports,1923642.0,USD,
+UN Comtrade,2004,HS 100610,Imports,100.34,t,
+UN Comtrade,2004,HS 100610,Imports,30383.0,USD,
+UN Comtrade,2004,HS 100620,Imports,130.863,t,
+UN Comtrade,2004,HS 100620,Imports,20020.0,USD,
+UN Comtrade,2004,HS 100620,Exports,181.605,t,
+UN Comtrade,2004,HS 100620,Exports,34961.0,USD,
+UN Comtrade,2004,HS 100630,Imports,50297.882,t,
+UN Comtrade,2004,HS 100630,Imports,8455661.0,USD,
+UN Comtrade,2004,HS 100630,Exports,5013.317,t,
+UN Comtrade,2004,HS 100630,Exports,1888681.0,USD,
+UN Comtrade,2005,HS 1006,Imports,31967.931,t,
+UN Comtrade,2005,HS 1006,Imports,2809334.0,USD,
+UN Comtrade,2005,HS 1006,Exports,8814.939,t,
+UN Comtrade,2005,HS 1006,Exports,2981580.0,USD,
+UN Comtrade,2005,HS 100610,Imports,3.065,t,
+UN Comtrade,2005,HS 100610,Imports,4200.0,USD,
+UN Comtrade,2005,HS 100610,Exports,18.144,t,
+UN Comtrade,2005,HS 100610,Exports,4036.0,USD,
+UN Comtrade,2005,HS 100620,Imports,224.213,t,
+UN Comtrade,2005,HS 100620,Imports,36393.0,USD,
+UN Comtrade,2005,HS 100620,Exports,3343.98,t,
+UN Comtrade,2005,HS 100620,Exports,1205509.0,USD,
+UN Comtrade,2005,HS 100630,Imports,31740.654,t,
+UN Comtrade,2005,HS 100630,Imports,2768741.0,USD,
+UN Comtrade,2005,HS 100630,Exports,5452.815,t,
+UN Comtrade,2005,HS 100630,Exports,1772034.0,USD,
+UN Comtrade,2006,HS 1006,Imports,31945.138,t,
+UN Comtrade,2006,HS 1006,Imports,3271427.0,USD,
+UN Comtrade,2006,HS 1006,Exports,5603.748,t,
+UN Comtrade,2006,HS 1006,Exports,2415920.0,USD,
+UN Comtrade,2006,HS 100620,Imports,920.502,t,
+UN Comtrade,2006,HS 100620,Imports,310871.0,USD,
+UN Comtrade,2006,HS 100620,Exports,675.034,t,
+UN Comtrade,2006,HS 100620,Exports,244729.0,USD,
+UN Comtrade,2006,HS 100630,Imports,31024.637,t,
+UN Comtrade,2006,HS 100630,Imports,2960556.0,USD,
+UN Comtrade,2006,HS 100630,Exports,4601.214,t,
+UN Comtrade,2006,HS 100630,Exports,2002824.0,USD,
+UN Comtrade,2006,HS 100610,Exports,304.0,t,
+UN Comtrade,2006,HS 100610,Exports,159535.0,USD,
+UN Comtrade,2006,HS 100640,Exports,23.5,t,
+UN Comtrade,2006,HS 100640,Exports,8832.0,USD,
+UN Comtrade,2007,HS 1006,Imports,63946.301,t,
+UN Comtrade,2007,HS 1006,Imports,6667906.0,USD,
+UN Comtrade,2007,HS 1006,Exports,4440.637,t,
+UN Comtrade,2007,HS 1006,Exports,1555940.0,USD,
+UN Comtrade,2007,HS 100610,Imports,236.014,t,
+UN Comtrade,2007,HS 100610,Imports,28591.0,USD,
+UN Comtrade,2007,HS 100610,Exports,2.137,t,
+UN Comtrade,2007,HS 100610,Exports,10970.0,USD,
+UN Comtrade,2007,HS 100620,Imports,14369.19,t,
+UN Comtrade,2007,HS 100620,Imports,1990060.0,USD,
+UN Comtrade,2007,HS 100620,Exports,1076.0,t,
+UN Comtrade,2007,HS 100620,Exports,472480.0,USD,
+UN Comtrade,2007,HS 100630,Imports,49341.096,t,
+UN Comtrade,2007,HS 100630,Imports,4649255.0,USD,
+UN Comtrade,2007,HS 100630,Exports,3362.5,t,
+UN Comtrade,2007,HS 100630,Exports,1072490.0,USD,
+UN Comtrade,2008,HS 1006,Imports,27516.026,t,
+UN Comtrade,2008,HS 1006,Imports,6600384.0,USD,
+UN Comtrade,2008,HS 1006,Exports,6084.485,t,
+UN Comtrade,2008,HS 1006,Exports,2427376.0,USD,
+UN Comtrade,2008,HS 100610,Imports,300.0,t,
+UN Comtrade,2008,HS 100610,Imports,35425.0,USD,
+UN Comtrade,2008,HS 100610,Exports,1466.0,t,
+UN Comtrade,2008,HS 100610,Exports,478253.0,USD,
+UN Comtrade,2008,HS 100620,Imports,5399.277,t,
+UN Comtrade,2008,HS 100620,Imports,4434724.0,USD,
+UN Comtrade,2008,HS 100630,Imports,21807.718,t,
+UN Comtrade,2008,HS 100630,Imports,2128546.0,USD,
+UN Comtrade,2008,HS 100630,Exports,4568.485,t,
+UN Comtrade,2008,HS 100630,Exports,1936927.0,USD,
+UN Comtrade,2008,HS 100640,Imports,9.031,t,
+UN Comtrade,2008,HS 100640,Imports,1688.0,USD,
+UN Comtrade,2008,HS 100640,Exports,50.0,t,
+UN Comtrade,2008,HS 100640,Exports,12196.0,USD,
+UN Comtrade,2009,HS 1006,Imports,11392.108,t,
+UN Comtrade,2009,HS 1006,Imports,2618078.0,USD,
+UN Comtrade,2009,HS 1006,Exports,15929.715,t,
+UN Comtrade,2009,HS 1006,Exports,11002666.0,USD,
+UN Comtrade,2009,HS 100620,Imports,87.146,t,
+UN Comtrade,2009,HS 100620,Imports,33474.0,USD,
+UN Comtrade,2009,HS 100620,Exports,48.0,t,
+UN Comtrade,2009,HS 100620,Exports,19710.0,USD,
+UN Comtrade,2009,HS 100630,Imports,11303.734,t,
+UN Comtrade,2009,HS 100630,Imports,2584370.0,USD,
+UN Comtrade,2009,HS 100630,Exports,13400.625,t,
+UN Comtrade,2009,HS 100630,Exports,9580995.0,USD,
+UN Comtrade,2009,HS 100640,Imports,1.229,t,
+UN Comtrade,2009,HS 100640,Imports,235.0,USD,
+UN Comtrade,2009,HS 100640,Exports,1977.09,t,
+UN Comtrade,2009,HS 100640,Exports,1251412.0,USD,
+UN Comtrade,2009,HS 100610,Exports,504.0,t,
+UN Comtrade,2009,HS 100610,Exports,150549.0,USD,
+UN Comtrade,2010,HS 1006,Imports,8670.626,t,
+UN Comtrade,2010,HS 1006,Imports,3195122.0,USD,
+UN Comtrade,2010,HS 1006,Exports,51181.082,t,
+UN Comtrade,2010,HS 1006,Exports,34748131.0,USD,
+UN Comtrade,2010,HS 100620,Imports,4043.433,t,
+UN Comtrade,2010,HS 100620,Imports,2199659.0,USD,
+UN Comtrade,2010,HS 100620,Exports,33.0,t,
+UN Comtrade,2010,HS 100620,Exports,53998.0,USD,
+UN Comtrade,2010,HS 100630,Imports,4627.193,t,
+UN Comtrade,2010,HS 100630,Imports,995463.0,USD,
+UN Comtrade,2010,HS 100630,Exports,48201.992,t,
+UN Comtrade,2010,HS 100630,Exports,32556774.0,USD,
+UN Comtrade,2010,HS 100640,Exports,2946.09,t,
+UN Comtrade,2010,HS 100640,Exports,2137359.0,USD,
+UN Comtrade,2011,HS 1006,Imports,9274.165,t,
+UN Comtrade,2011,HS 1006,Imports,3698561.0,USD,
+UN Comtrade,2011,HS 1006,Exports,174519.839,t,
+UN Comtrade,2011,HS 1006,Exports,106367534.0,USD,
+UN Comtrade,2011,HS 100620,Imports,1838.057,t,
+UN Comtrade,2011,HS 100620,Imports,1037114.0,USD,
+UN Comtrade,2011,HS 100630,Imports,7436.109,t,
+UN Comtrade,2011,HS 100630,Imports,2661447.0,USD,
+UN Comtrade,2011,HS 100630,Exports,167569.789,t,
+UN Comtrade,2011,HS 100630,Exports,103170818.0,USD,
+UN Comtrade,2011,HS 100610,Exports,1356.0,t,
+UN Comtrade,2011,HS 100610,Exports,548469.0,USD,
+UN Comtrade,2011,HS 100640,Exports,5594.05,t,
+UN Comtrade,2011,HS 100640,Exports,2648247.0,USD,
+UN Comtrade,2012,HS 1006,Imports,116290.827,t,
+UN Comtrade,2012,HS 1006,Imports,15856951.0,USD,
+UN Comtrade,2012,HS 1006,Exports,196617.641,t,
+UN Comtrade,2012,HS 1006,Exports,139358678.0,USD,
+UN Comtrade,2012,HS 100610,Imports,102.0,t,
+UN Comtrade,2012,HS 100610,Imports,59115.0,USD,
+UN Comtrade,2012,HS 100620,Imports,2835.014,t,
+UN Comtrade,2012,HS 100620,Imports,1539936.0,USD,
+UN Comtrade,2012,HS 100620,Exports,5.0,t,
+UN Comtrade,2012,HS 100620,Exports,5936.0,USD,
+UN Comtrade,2012,HS 100630,Imports,107174.212,t,
+UN Comtrade,2012,HS 100630,Imports,13503977.0,USD,
+UN Comtrade,2012,HS 100630,Exports,194365.931,t,
+UN Comtrade,2012,HS 100630,Exports,138459802.0,USD,
+UN Comtrade,2012,HS 100640,Imports,6179.6,t,
+UN Comtrade,2012,HS 100640,Imports,753922.0,USD,
+UN Comtrade,2012,HS 100640,Exports,2246.71,t,
+UN Comtrade,2012,HS 100640,Exports,892941.0,USD,
+UN Comtrade,2013,HS 1006,Imports,41253.682,t,
+UN Comtrade,2013,HS 1006,Imports,6027259.0,USD,
+UN Comtrade,2013,HS 1006,Exports,352147.338,t,
+UN Comtrade,2013,HS 1006,Exports,251368953.0,USD,
+UN Comtrade,2013,HS 100610,Imports,51.137,t,
+UN Comtrade,2013,HS 100610,Imports,17775.0,USD,
+UN Comtrade,2013,HS 100610,Exports,9.223,t,
+UN Comtrade,2013,HS 100610,Exports,11684.0,USD,
+UN Comtrade,2013,HS 100620,Imports,605.296,t,
+UN Comtrade,2013,HS 100620,Imports,328480.0,USD,
+UN Comtrade,2013,HS 100620,Exports,123.11,t,
+UN Comtrade,2013,HS 100620,Exports,51526.0,USD,
+UN Comtrade,2013,HS 100630,Imports,40597.249,t,
+UN Comtrade,2013,HS 100630,Imports,5681005.0,USD,
+UN Comtrade,2013,HS 100630,Exports,348132.508,t,
+UN Comtrade,2013,HS 100630,Exports,249520275.0,USD,
+UN Comtrade,2013,HS 100640,Exports,3882.497,t,
+UN Comtrade,2013,HS 100640,Exports,1785468.0,USD,
+UN Comtrade,2014,HS 1006,Imports,24756.798,t,
+UN Comtrade,2014,HS 1006,Imports,8166540.0,USD,
+UN Comtrade,2014,HS 1006,Exports,347266.723,t,
+UN Comtrade,2014,HS 1006,Exports,231485206.0,USD,
+UN Comtrade,2014,HS 100610,Exports,101.0,t,
+UN Comtrade,2014,HS 100610,Exports,30437.0,USD,
+UN Comtrade,2014,HS 100620,Imports,9092.183,t,
+UN Comtrade,2014,HS 100620,Imports,5151239.0,USD,
+UN Comtrade,2014,HS 100620,Exports,1.624,t,
+UN Comtrade,2014,HS 100620,Exports,1974.0,USD,
+UN Comtrade,2014,HS 100630,Imports,15579.168,t,
+UN Comtrade,2014,HS 100630,Imports,3004943.0,USD,
+UN Comtrade,2014,HS 100630,Exports,340710.212,t,
+UN Comtrade,2014,HS 100630,Exports,228999455.0,USD,
+UN Comtrade,2014,HS 100640,Imports,85.447,t,
+UN Comtrade,2014,HS 100640,Imports,10357.0,USD,
+UN Comtrade,2014,HS 100640,Exports,6453.887,t,
+UN Comtrade,2014,HS 100640,Exports,2453340.0,USD,
+UN Comtrade,2015,HS 1006,Imports,67590.919,t,
+UN Comtrade,2015,HS 1006,Imports,10994689.0,USD,
+UN Comtrade,2015,HS 1006,Exports,465798.642,t,
+UN Comtrade,2015,HS 1006,Exports,284905325.0,USD,
+UN Comtrade,2015,HS 100610,Imports,24.05,t,
+UN Comtrade,2015,HS 100610,Imports,19660.0,USD,
+UN Comtrade,2015,HS 100610,Exports,268.8,t,
+UN Comtrade,2015,HS 100610,Exports,88786.0,USD,
+UN Comtrade,2015,HS 100620,Imports,300.796,t,
+UN Comtrade,2015,HS 100620,Imports,117794.0,USD,
+UN Comtrade,2015,HS 100620,Exports,16.95,t,
+UN Comtrade,2015,HS 100620,Exports,23927.0,USD,
+UN Comtrade,2015,HS 100630,Imports,67266.073,t,
+UN Comtrade,2015,HS 100630,Imports,10857235.0,USD,
+UN Comtrade,2015,HS 100630,Exports,461013.602,t,
+UN Comtrade,2015,HS 100630,Exports,282984644.0,USD,
+UN Comtrade,2015,HS 100640,Exports,4499.29,t,
+UN Comtrade,2015,HS 100640,Exports,1807968.0,USD,
+UN Comtrade,2016,HS 1006,Imports,27034.643,t,
+UN Comtrade,2016,HS 1006,Imports,9677486.0,USD,
+UN Comtrade,2016,HS 1006,Exports,530753.019,t,
+UN Comtrade,2016,HS 1006,Exports,305886025.0,USD,
+UN Comtrade,2016,HS 100620,Imports,4140.126,t,
+UN Comtrade,2016,HS 100620,Imports,2076818.0,USD,
+UN Comtrade,2016,HS 100620,Exports,643.5,t,
+UN Comtrade,2016,HS 100620,Exports,429227.0,USD,
+UN Comtrade,2016,HS 100630,Imports,18976.917,t,
+UN Comtrade,2016,HS 100630,Imports,6430286.0,USD,
+UN Comtrade,2016,HS 100630,Exports,525583.841,t,
+UN Comtrade,2016,HS 100630,Exports,303544325.0,USD,
+UN Comtrade,2016,HS 100640,Imports,3917.6,t,
+UN Comtrade,2016,HS 100640,Imports,1170382.0,USD,
+UN Comtrade,2016,HS 100640,Exports,2237.158,t,
+UN Comtrade,2016,HS 100640,Exports,1199173.0,USD,
+UN Comtrade,2016,HS 100610,Exports,2288.52,t,
+UN Comtrade,2016,HS 100610,Exports,713300.0,USD,
+UN Comtrade,2017,HS 1006,Imports,4754.446637,t,estimated
+UN Comtrade,2017,HS 1006,Imports,3837248.28,USD,
+UN Comtrade,2017,HS 1006,Exports,429079.321958,t,estimated
+UN Comtrade,2017,HS 1006,Exports,341216958.18,USD,
+UN Comtrade,2017,HS 100610,Imports,0.584092,t,estimated
+UN Comtrade,2017,HS 100610,Imports,380.26,USD,
+UN Comtrade,2017,HS 100610,Exports,1437.156514,t,estimated
+UN Comtrade,2017,HS 100610,Exports,814357.52,USD,
+UN Comtrade,2017,HS 100620,Imports,1111.913312,t,estimated
+UN Comtrade,2017,HS 100620,Imports,966965.64,USD,
+UN Comtrade,2017,HS 100620,Exports,1169.669953,t,estimated
+UN Comtrade,2017,HS 100620,Exports,882555.43,USD,
+UN Comtrade,2017,HS 100630,Imports,3468.841887,t,estimated
+UN Comtrade,2017,HS 100630,Imports,2794190.36,USD,
+UN Comtrade,2017,HS 100630,Exports,422869.972325,t,estimated
+UN Comtrade,2017,HS 100630,Exports,338295977.86,USD,
+UN Comtrade,2017,HS 100640,Imports,173.10734599999998,t,estimated
+UN Comtrade,2017,HS 100640,Imports,75712.02,USD,
+UN Comtrade,2017,HS 100640,Exports,3602.5231660000004,t,estimated
+UN Comtrade,2017,HS 100640,Exports,1224067.37,USD,
+UN Comtrade,2018,HS 1006,Imports,10764.14672,t,estimated
+UN Comtrade,2018,HS 1006,Imports,10912263.47,USD,
+UN Comtrade,2018,HS 1006,Exports,440544.090551,t,estimated
+UN Comtrade,2018,HS 1006,Exports,410747352.45,USD,
+UN Comtrade,2018,HS 100610,Exports,1633.470196,t,estimated
+UN Comtrade,2018,HS 100610,Exports,661710.18,USD,
+UN Comtrade,2018,HS 100620,Imports,1968.5654690000001,t,estimated
+UN Comtrade,2018,HS 100620,Imports,1872574.06,USD,
+UN Comtrade,2018,HS 100620,Exports,666.533612,t,estimated
+UN Comtrade,2018,HS 100620,Exports,611889.53,USD,
+UN Comtrade,2018,HS 100630,Imports,8525.694184,t,estimated
+UN Comtrade,2018,HS 100630,Imports,8919883.49,USD,
+UN Comtrade,2018,HS 100630,Exports,432856.85951700003,t,estimated
+UN Comtrade,2018,HS 100630,Exports,407299189.94,USD,
+UN Comtrade,2018,HS 100640,Imports,269.887066,t,estimated
+UN Comtrade,2018,HS 100640,Imports,119805.92,USD,
+UN Comtrade,2018,HS 100640,Exports,5387.227226,t,estimated
+UN Comtrade,2018,HS 100640,Exports,2174562.8,USD,
+UN Comtrade,2019,HS 1006,Imports,23293.32785,t,
+UN Comtrade,2019,HS 1006,Imports,9260823.17,USD,
+UN Comtrade,2019,HS 1006,Exports,555456.8017000001,t,
+UN Comtrade,2019,HS 1006,Exports,421107600.83,USD,
+UN Comtrade,2019,HS 100610,Imports,493.624,t,
+UN Comtrade,2019,HS 100610,Imports,212888.39,USD,
+UN Comtrade,2019,HS 100610,Exports,17.0,t,
+UN Comtrade,2019,HS 100610,Exports,8458.28,USD,
+UN Comtrade,2019,HS 100620,Imports,2419.07695,t,
+UN Comtrade,2019,HS 100620,Imports,1234791.49,USD,
+UN Comtrade,2019,HS 100620,Exports,4820.604,t,
+UN Comtrade,2019,HS 100620,Exports,3412053.53,USD,
+UN Comtrade,2019,HS 100630,Imports,20352.0869,t,
+UN Comtrade,2019,HS 100630,Imports,7804079.17,USD,
+UN Comtrade,2019,HS 100630,Exports,546722.0492,t,
+UN Comtrade,2019,HS 100630,Exports,415333085.89,USD,
+UN Comtrade,2019,HS 100640,Imports,28.54,t,
+UN Comtrade,2019,HS 100640,Imports,9064.12,USD,
+UN Comtrade,2019,HS 100640,Exports,3897.1485,t,
+UN Comtrade,2019,HS 100640,Exports,2354003.13,USD,
+UN Comtrade,2020,HS 1006,Imports,17579.19311,t,
+UN Comtrade,2020,HS 1006,Imports,7114126.38,USD,
+UN Comtrade,2020,HS 1006,Exports,654287.4304,t,
+UN Comtrade,2020,HS 1006,Exports,470664749.09,USD,
+UN Comtrade,2020,HS 100610,Imports,1857.04069,t,
+UN Comtrade,2020,HS 100610,Imports,813320.57,USD,
+UN Comtrade,2020,HS 100610,Exports,83.73,t,
+UN Comtrade,2020,HS 100610,Exports,47726.1,USD,
+UN Comtrade,2020,HS 100620,Imports,1018.37881,t,
+UN Comtrade,2020,HS 100620,Imports,520406.31,USD,
+UN Comtrade,2020,HS 100620,Exports,12057.804,t,
+UN Comtrade,2020,HS 100620,Exports,7788838.43,USD,
+UN Comtrade,2020,HS 100630,Imports,11674.552609999999,t,
+UN Comtrade,2020,HS 100630,Imports,4682728.12,USD,
+UN Comtrade,2020,HS 100630,Exports,638202.0504,t,
+UN Comtrade,2020,HS 100630,Exports,460357643.87,USD,
+UN Comtrade,2020,HS 100640,Imports,3029.221,t,
+UN Comtrade,2020,HS 100640,Imports,1097671.38,USD,
+UN Comtrade,2020,HS 100640,Exports,3943.846,t,
+UN Comtrade,2020,HS 100640,Exports,2470540.69,USD,
+UN Comtrade,2021,HS 1006,Imports,10591.85614,t,
+UN Comtrade,2021,HS 1006,Imports,4727474.72,USD,
+UN Comtrade,2021,HS 1006,Exports,635267.6704,t,
+UN Comtrade,2021,HS 1006,Exports,422452534.75,USD,
+UN Comtrade,2021,HS 100610,Imports,3516.765,t,
+UN Comtrade,2021,HS 100610,Imports,1616193.52,USD,
+UN Comtrade,2021,HS 100610,Exports,1.0,t,
+UN Comtrade,2021,HS 100610,Exports,3029.97,USD,
+UN Comtrade,2021,HS 100620,Imports,1130.03345,t,
+UN Comtrade,2021,HS 100620,Imports,594498.71,USD,
+UN Comtrade,2021,HS 100620,Exports,5977.324,t,
+UN Comtrade,2021,HS 100620,Exports,4430050.41,USD,
+UN Comtrade,2021,HS 100630,Imports,4916.44969,t,
+UN Comtrade,2021,HS 100630,Imports,2124720.94,USD,
+UN Comtrade,2021,HS 100630,Exports,622604.4724,t,
+UN Comtrade,2021,HS 100630,Exports,414167954.12,USD,
+UN Comtrade,2021,HS 100640,Imports,1028.608,t,
+UN Comtrade,2021,HS 100640,Imports,392061.55,USD,
+UN Comtrade,2021,HS 100640,Exports,6684.874,t,
+UN Comtrade,2021,HS 100640,Exports,3851500.25,USD,
+UN Comtrade,2022,HS 1006,Imports,7868.32279,t,
+UN Comtrade,2022,HS 1006,Imports,3482677.27,USD,
+UN Comtrade,2022,HS 1006,Exports,641734.7472000001,t,
+UN Comtrade,2022,HS 1006,Exports,415995401.79,USD,
+UN Comtrade,2022,HS 100610,Imports,2588.64,t,
+UN Comtrade,2022,HS 100610,Imports,1257082.0,USD,
+UN Comtrade,2022,HS 100620,Imports,1405.07774,t,
+UN Comtrade,2022,HS 100620,Imports,766769.02,USD,
+UN Comtrade,2022,HS 100620,Exports,5600.948,t,
+UN Comtrade,2022,HS 100620,Exports,5333681.55,USD,
+UN Comtrade,2022,HS 100630,Imports,3536.6162400000003,t,
+UN Comtrade,2022,HS 100630,Imports,1350543.7,USD,
+UN Comtrade,2022,HS 100630,Exports,629303.9188999999,t,
+UN Comtrade,2022,HS 100630,Exports,406292320.45,USD,
+UN Comtrade,2022,HS 100640,Imports,337.98881,t,
+UN Comtrade,2022,HS 100640,Imports,108282.55,USD,
+UN Comtrade,2022,HS 100640,Exports,6829.8803,t,
+UN Comtrade,2022,HS 100640,Exports,4369399.79,USD,
+UN Comtrade,2023,HS 1006,Imports,17164.444613000003,t,
+UN Comtrade,2023,HS 1006,Imports,7274869.84,USD,
+UN Comtrade,2023,HS 1006,Exports,1789484.521723,t,
+UN Comtrade,2023,HS 1006,Exports,815034482.768,USD,
+UN Comtrade,2023,HS 100610,Imports,4282.817338999999,t,
+UN Comtrade,2023,HS 100610,Imports,1912681.03,USD,
+UN Comtrade,2023,HS 100610,Exports,1124783.37,t,
+UN Comtrade,2023,HS 100610,Exports,348298541.337,USD,
+UN Comtrade,2023,HS 100620,Imports,3558.6571,t,
+UN Comtrade,2023,HS 100620,Imports,2274716.59,USD,
+UN Comtrade,2023,HS 100620,Exports,6704.6377999999995,t,
+UN Comtrade,2023,HS 100620,Exports,6365227.07,USD,
+UN Comtrade,2023,HS 100630,Imports,2084.518105,t,
+UN Comtrade,2023,HS 100630,Imports,849335.02,USD,
+UN Comtrade,2023,HS 100630,Exports,647349.914923,t,
+UN Comtrade,2023,HS 100630,Exports,454303235.0,USD,
+UN Comtrade,2023,HS 100640,Imports,7238.45207,t,
+UN Comtrade,2023,HS 100640,Imports,2238137.2,USD,
+UN Comtrade,2023,HS 100640,Exports,10646.599,t,
+UN Comtrade,2023,HS 100640,Exports,6067479.36,USD,
+UN Comtrade,2024,HS 1006,Imports,9745.441859999999,t,
+UN Comtrade,2024,HS 1006,Imports,6088776.39,USD,
+UN Comtrade,2024,HS 1006,Exports,5663177.38487,t,
+UN Comtrade,2024,HS 1006,Exports,1889425383.802,USD,
+UN Comtrade,2024,HS 100610,Imports,3392.067,t,
+UN Comtrade,2024,HS 100610,Imports,2459450.96,USD,
+UN Comtrade,2024,HS 100610,Exports,5011846.558,t,
+UN Comtrade,2024,HS 100610,Exports,1398242948.712,USD,
+UN Comtrade,2024,HS 100620,Imports,2132.28702,t,
+UN Comtrade,2024,HS 100620,Imports,1203919.72,USD,
+UN Comtrade,2024,HS 100620,Exports,4557.14594,t,
+UN Comtrade,2024,HS 100620,Exports,4510526.02,USD,
+UN Comtrade,2024,HS 100630,Imports,2757.62984,t,
+UN Comtrade,2024,HS 100630,Imports,1379037.08,USD,
+UN Comtrade,2024,HS 100630,Exports,639439.4549299999,t,
+UN Comtrade,2024,HS 100630,Exports,482185120.48,USD,
+UN Comtrade,2024,HS 100640,Imports,1463.458,t,
+UN Comtrade,2024,HS 100640,Imports,1046368.63,USD,
+UN Comtrade,2024,HS 100640,Exports,7334.226,t,
+UN Comtrade,2024,HS 100640,Exports,4486788.59,USD,
+UN Comtrade,2025,HS 1006,Imports,10326.750789999998,t,
+UN Comtrade,2025,HS 1006,Imports,5474193.87,USD,
+UN Comtrade,2025,HS 1006,Exports,5690791.34442,t,
+UN Comtrade,2025,HS 1006,Exports,1560863236.864,USD,
+UN Comtrade,2025,HS 100610,Imports,1576.329,t,
+UN Comtrade,2025,HS 100610,Imports,1073447.96,USD,
+UN Comtrade,2025,HS 100610,Exports,4908326.169,t,
+UN Comtrade,2025,HS 100610,Exports,1002996738.9,USD,
+UN Comtrade,2025,HS 100620,Imports,562.90004,t,
+UN Comtrade,2025,HS 100620,Imports,266184.21,USD,
+UN Comtrade,2025,HS 100620,Exports,5253.51113,t,
+UN Comtrade,2025,HS 100620,Exports,4691925.55,USD,
+UN Comtrade,2025,HS 100630,Imports,7956.52175,t,
+UN Comtrade,2025,HS 100630,Imports,3994154.81,USD,
+UN Comtrade,2025,HS 100630,Exports,769602.1362899999,t,
+UN Comtrade,2025,HS 100630,Exports,550058581.334,USD,
+UN Comtrade,2025,HS 100640,Imports,231.0,t,
+UN Comtrade,2025,HS 100640,Imports,140406.89,USD,
+UN Comtrade,2025,HS 100640,Exports,7609.528,t,
+UN Comtrade,2025,HS 100640,Exports,3115991.08,USD,
+WITS,2000,HS 1006,Exports,874.03,1000 USD,
+WITS,2000,HS 1006,Exports,6164500.0,Kg,
+WITS,2000,HS 1006,Imports,4794.57,1000 USD,
+WITS,2000,HS 1006,Imports,37273700.0,Kg,
+WITS,2001,HS 1006,Exports,2387.67,1000 USD,
+WITS,2001,HS 1006,Exports,7020050.0,Kg,
+WITS,2001,HS 1006,Imports,3125.03,1000 USD,
+WITS,2001,HS 1006,Imports,32405400.0,Kg,
+WITS,2002,HS 1006,Exports,4463.52,1000 USD,
+WITS,2002,HS 1006,Exports,14390800.0,Kg,
+WITS,2002,HS 1006,Imports,8888.71,1000 USD,
+WITS,2002,HS 1006,Imports,57229800.0,Kg,
+WITS,2003,HS 1006,Exports,642.82,1000 USD,
+WITS,2003,HS 1006,Exports,2282790.0,Kg,
+WITS,2003,HS 1006,Imports,7279.74,1000 USD,
+WITS,2003,HS 1006,Imports,57959800.0,Kg,
+WITS,2004,HS 1006,Exports,1923.64,1000 USD,
+WITS,2004,HS 1006,Exports,5194920.0,Kg,
+WITS,2004,HS 1006,Imports,8506.06,1000 USD,
+WITS,2004,HS 1006,Imports,50529100.0,Kg,
+WITS,2005,HS 1006,Exports,2981.58,1000 USD,
+WITS,2005,HS 1006,Exports,8814940.0,Kg,
+WITS,2005,HS 1006,Imports,2809.33,1000 USD,
+WITS,2005,HS 1006,Imports,31967900.0,Kg,
+WITS,2006,HS 1006,Exports,2415.92,1000 USD,
+WITS,2006,HS 1006,Exports,5603750.0,Kg,
+WITS,2006,HS 1006,Imports,3271.43,1000 USD,
+WITS,2006,HS 1006,Imports,31945100.0,Kg,
+WITS,2007,HS 1006,Exports,1555.94,1000 USD,
+WITS,2007,HS 1006,Exports,4440640.0,Kg,
+WITS,2007,HS 1006,Imports,6667.91,1000 USD,
+WITS,2007,HS 1006,Imports,63946300.0,Kg,
+WITS,2008,HS 1006,Exports,2427.38,1000 USD,
+WITS,2008,HS 1006,Exports,6084490.0,Kg,
+WITS,2008,HS 1006,Imports,6600.38,1000 USD,
+WITS,2008,HS 1006,Imports,27516000.0,Kg,
+WITS,2009,HS 1006,Exports,11002.67,1000 USD,
+WITS,2009,HS 1006,Exports,15929700.0,Kg,
+WITS,2009,HS 1006,Imports,2618.08,1000 USD,
+WITS,2009,HS 1006,Imports,11392100.0,Kg,
+WITS,2010,HS 1006,Exports,34748.13,1000 USD,
+WITS,2010,HS 1006,Exports,51181100.0,Kg,
+WITS,2010,HS 1006,Imports,3195.12,1000 USD,
+WITS,2010,HS 1006,Imports,8670630.0,Kg,
+WITS,2011,HS 1006,Exports,106367.53,1000 USD,
+WITS,2011,HS 1006,Exports,174520000.0,Kg,
+WITS,2011,HS 1006,Imports,3698.56,1000 USD,
+WITS,2011,HS 1006,Imports,9274170.0,Kg,
+WITS,2012,HS 1006,Exports,139358.68,1000 USD,
+WITS,2012,HS 1006,Exports,196618000.0,Kg,
+WITS,2012,HS 1006,Imports,15856.95,1000 USD,
+WITS,2012,HS 1006,Imports,116291000.0,Kg,
+WITS,2013,HS 1006,Exports,251368.95,1000 USD,
+WITS,2013,HS 1006,Exports,352147000.0,Kg,
+WITS,2013,HS 1006,Imports,6027.26,1000 USD,
+WITS,2013,HS 1006,Imports,41253700.0,Kg,
+WITS,2014,HS 1006,Exports,231485.21,1000 USD,
+WITS,2014,HS 1006,Exports,347267000.0,Kg,
+WITS,2014,HS 1006,Imports,8166.54,1000 USD,
+WITS,2014,HS 1006,Imports,24756800.0,Kg,
+WITS,2015,HS 1006,Exports,284905.33,1000 USD,
+WITS,2015,HS 1006,Exports,465799000.0,Kg,
+WITS,2015,HS 1006,Imports,10994.69,1000 USD,
+WITS,2015,HS 1006,Imports,67590900.0,Kg,
+WITS,2016,HS 1006,Exports,305886.03,1000 USD,
+WITS,2016,HS 1006,Exports,530753000.0,Kg,
+WITS,2016,HS 1006,Imports,9677.49,1000 USD,
+WITS,2016,HS 1006,Imports,27034600.0,Kg,
+WITS,2017,HS 1006,Exports,341216.96,1000 USD,
+WITS,2017,HS 1006,Exports,429079000.0,Kg,
+WITS,2017,HS 1006,Imports,3837.25,1000 USD,
+WITS,2017,HS 1006,Imports,4754450.0,Kg,
+WITS,2018,HS 1006,Exports,410747.35,1000 USD,
+WITS,2018,HS 1006,Exports,440544000.0,Kg,
+WITS,2018,HS 1006,Imports,10912.26,1000 USD,
+WITS,2018,HS 1006,Imports,10764100.0,Kg,
+WITS,2019,HS 1006,Exports,421107.6,1000 USD,
+WITS,2019,HS 1006,Exports,555457000.0,Kg,
+WITS,2019,HS 1006,Imports,9260.82,1000 USD,
+WITS,2019,HS 1006,Imports,23293300.0,Kg,
+WITS,2020,HS 1006,Exports,470664.75,1000 USD,
+WITS,2020,HS 1006,Exports,654287000.0,Kg,
+WITS,2020,HS 1006,Imports,7114.13,1000 USD,
+WITS,2020,HS 1006,Imports,17579200.0,Kg,
+WITS,2021,HS 1006,Exports,422452.53,1000 USD,
+WITS,2021,HS 1006,Exports,635268000.0,Kg,
+WITS,2021,HS 1006,Imports,4727.47,1000 USD,
+WITS,2021,HS 1006,Imports,10591900.0,Kg,
+WITS,2022,HS 1006,Exports,415995.4,1000 USD,
+WITS,2022,HS 1006,Exports,641735000.0,Kg,
+WITS,2022,HS 1006,Imports,3482.68,1000 USD,
+WITS,2022,HS 1006,Imports,7868320.0,Kg,
+WITS,2023,HS 1006,Exports,815034.48,1000 USD,
+WITS,2023,HS 1006,Exports,1789480000.0,Kg,
+WITS,2023,HS 1006,Imports,7274.87,1000 USD,
+WITS,2023,HS 1006,Imports,17164400.0,Kg,
+WITS,2024,HS 1006,Exports,1889425.38,1000 USD,
+WITS,2024,HS 1006,Exports,5663180000.0,Kg,
+WITS,2024,HS 1006,Imports,6088.78,1000 USD,
+WITS,2024,HS 1006,Imports,9745070.0,Kg,
